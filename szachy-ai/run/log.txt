@@ -1,0 +1,578 @@
+iteracja 1: partie 14, rozstrzygnięte 14, pozycje 1102, błąd 3.918, 2.3 min
+iteracja 2: partie 5, rozstrzygnięte 2, pozycje 1111, błąd 3.164, 1.9 min
+iteracja 3: partie 4, rozstrzygnięte 3, pozycje 1029, błąd 2.948, 0.8 min
+iteracja 4: partie 5, rozstrzygnięte 3, pozycje 1015, błąd 2.797, 1.2 min
+iteracja 5: partie 5, rozstrzygnięte 5, pozycje 1034, błąd 2.692, 1.7 min
+iteracja 6: partie 6, rozstrzygnięte 3, pozycje 1026, błąd 2.552, 1.3 min
+iteracja 7: partie 5, rozstrzygnięte 2, pozycje 1215, błąd 2.459, 1.1 min
+iteracja 8: partie 7, rozstrzygnięte 4, pozycje 1224, błąd 2.436, 1.2 min
+iteracja 9: partie 7, rozstrzygnięte 6, pozycje 1047, błąd 2.401, 1.0 min
+iteracja 10: partie 5, rozstrzygnięte 1, pozycje 1021, błąd 2.341, 1.9 min
+iteracja 11: partie 6, rozstrzygnięte 3, pozycje 1123, błąd 2.360, 1.6 min
+iteracja 12: partie 5, rozstrzygnięte 0, pozycje 1202, błąd 2.284, 1.0 min
+iteracja 13: partie 6, rozstrzygnięte 3, pozycje 1112, błąd 2.320, 1.6 min
+iteracja 14: partie 7, rozstrzygnięte 4, pozycje 1229, błąd 2.287, 1.5 min
+iteracja 15: partie 6, rozstrzygnięte 2, pozycje 1054, błąd 2.275, 1.3 min
+iteracja 16: partie 6, rozstrzygnięte 3, pozycje 1000, błąd 2.277, 1.6 min
+iteracja 17: partie 5, rozstrzygnięte 1, pozycje 1010, błąd 2.271, 1.4 min
+iteracja 18: partie 6, rozstrzygnięte 2, pozycje 1037, błąd 2.275, 1.4 min
+iteracja 19: partie 10, rozstrzygnięte 6, pozycje 1062, błąd 2.280, 2.1 min
+iteracja 20: partie 6, rozstrzygnięte 4, pozycje 1092, błąd 2.327, 1.1 min
+iteracja 21: partie 5, rozstrzygnięte 4, pozycje 1414, błąd 2.317, 1.0 min
+iteracja 22: partie 6, rozstrzygnięte 2, pozycje 1025, błąd 2.289, 1.1 min
+iteracja 23: partie 9, rozstrzygnięte 6, pozycje 1129, błąd 2.307, 1.7 min
+iteracja 24: partie 7, rozstrzygnięte 6, pozycje 1155, błąd 2.345, 1.0 min
+iteracja 25: partie 8, rozstrzygnięte 6, pozycje 1083, błąd 2.325, 1.3 min
+iteracja 26: partie 6, rozstrzygnięte 3, pozycje 1084, błąd 2.308, 1.3 min
+iteracja 27: partie 6, rozstrzygnięte 4, pozycje 1285, błąd 2.308, 0.8 min
+iteracja 28: partie 6, rozstrzygnięte 3, pozycje 1094, błąd 2.318, 0.7 min
+iteracja 29: partie 6, rozstrzygnięte 4, pozycje 1244, błąd 2.317, 1.4 min
+iteracja 30: partie 7, rozstrzygnięte 3, pozycje 1232, błąd 2.320, 1.0 min
+iteracja 31: partie 5, rozstrzygnięte 0, pozycje 1114, błąd 2.298, 0.7 min
+iteracja 32: partie 7, rozstrzygnięte 5, pozycje 1132, błąd 2.304, 1.0 min
+iteracja 33: partie 6, rozstrzygnięte 5, pozycje 1020, błąd 2.320, 1.4 min
+iteracja 34: partie 5, rozstrzygnięte 3, pozycje 1110, błąd 2.309, 0.7 min
+iteracja 35: partie 5, rozstrzygnięte 1, pozycje 1012, błąd 2.298, 0.6 min
+iteracja 36: partie 6, rozstrzygnięte 5, pozycje 1016, błąd 2.310, 1.6 min
+iteracja 37: partie 6, rozstrzygnięte 2, pozycje 1175, błąd 2.314, 1.3 min
+iteracja 38: partie 6, rozstrzygnięte 2, pozycje 1135, błąd 2.304, 1.0 min
+iteracja 39: partie 5, rozstrzygnięte 2, pozycje 1134, błąd 2.310, 1.2 min
+iteracja 40: partie 6, rozstrzygnięte 2, pozycje 1130, błąd 2.306, 1.5 min
+iteracja 41: partie 6, rozstrzygnięte 2, pozycje 1193, błąd 2.293, 1.2 min
+iteracja 42: partie 6, rozstrzygnięte 4, pozycje 1262, błąd 2.335, 1.2 min
+iteracja 43: partie 5, rozstrzygnięte 2, pozycje 1202, błąd 2.329, 1.8 min
+iteracja 44: partie 5, rozstrzygnięte 2, pozycje 1052, błąd 2.326, 0.9 min
+iteracja 45: partie 5, rozstrzygnięte 2, pozycje 1090, błąd 2.313, 1.0 min
+iteracja 46: partie 8, rozstrzygnięte 4, pozycje 1156, błąd 2.323, 1.8 min
+iteracja 47: partie 6, rozstrzygnięte 2, pozycje 1058, błąd 2.319, 1.7 min
+iteracja 48: partie 9, rozstrzygnięte 5, pozycje 1145, błąd 2.326, 2.0 min
+iteracja 49: partie 4, rozstrzygnięte 0, pozycje 1014, błąd 2.308, 0.9 min
+iteracja 50: partie 7, rozstrzygnięte 5, pozycje 1782, błąd 2.342, 0.7 min
+iteracja 51: partie 8, rozstrzygnięte 5, pozycje 1138, błąd 2.358, 1.6 min
+iteracja 52: partie 4, rozstrzygnięte 0, pozycje 1017, błąd 2.341, 1.1 min
+iteracja 53: partie 4, rozstrzygnięte 2, pozycje 1200, błąd 2.343, 0.6 min
+iteracja 54: partie 6, rozstrzygnięte 2, pozycje 1245, błąd 2.338, 1.0 min
+iteracja 55: partie 8, rozstrzygnięte 5, pozycje 1234, błąd 2.335, 1.4 min
+iteracja 56: partie 6, rozstrzygnięte 5, pozycje 1041, błąd 2.349, 1.3 min
+iteracja 57: partie 4, rozstrzygnięte 1, pozycje 1069, błąd 2.340, 0.8 min
+iteracja 58: partie 5, rozstrzygnięte 4, pozycje 1139, błąd 2.345, 0.8 min
+iteracja 59: partie 5, rozstrzygnięte 3, pozycje 1016, błąd 2.351, 0.9 min
+iteracja 60: partie 7, rozstrzygnięte 3, pozycje 1113, błąd 2.345, 1.1 min
+iteracja 61: partie 7, rozstrzygnięte 4, pozycje 1149, błąd 2.342, 1.4 min
+iteracja 62: partie 6, rozstrzygnięte 1, pozycje 1206, błąd 2.336, 1.4 min
+iteracja 63: partie 5, rozstrzygnięte 4, pozycje 1247, błąd 2.348, 1.4 min
+iteracja 64: partie 6, rozstrzygnięte 1, pozycje 1125, błąd 2.355, 1.6 min
+iteracja 65: partie 6, rozstrzygnięte 1, pozycje 1069, błąd 2.352, 2.0 min
+iteracja 66: partie 6, rozstrzygnięte 3, pozycje 1154, błąd 2.355, 1.3 min
+iteracja 67: partie 5, rozstrzygnięte 2, pozycje 1140, błąd 2.349, 1.2 min
+iteracja 68: partie 7, rozstrzygnięte 5, pozycje 1164, błąd 2.348, 2.0 min
+iteracja 69: partie 5, rozstrzygnięte 1, pozycje 1011, błąd 2.359, 1.2 min
+iteracja 70: partie 11, rozstrzygnięte 7, pozycje 1054, błąd 2.748, 1.5 min, 11 poz./s
+iteracja 71: partie 36, rozstrzygnięte 30, pozycje 3630, błąd 2.982, 1.4 min, 43 poz./s
+iteracja 72: partie 36, rozstrzygnięte 29, pozycje 3327, błąd 3.010, 1.5 min, 37 poz./s
+iteracja 73: partie 36, rozstrzygnięte 27, pozycje 3430, błąd 3.008, 1.6 min, 36 poz./s
+iteracja 74: partie 30, rozstrzygnięte 21, pozycje 3558, błąd 2.984, 1.6 min, 38 poz./s
+iteracja 75: partie 36, rozstrzygnięte 27, pozycje 3478, błąd 3.002, 1.5 min, 37 poz./s
+iteracja 76: partie 33, rozstrzygnięte 28, pozycje 3495, błąd 3.032, 1.6 min, 37 poz./s
+iteracja 77: partie 37, rozstrzygnięte 32, pozycje 3773, błąd 3.067, 1.6 min, 41 poz./s
+iteracja 78: partie 42, rozstrzygnięte 33, pozycje 3364, błąd 3.085, 1.6 min, 36 poz./s
+iteracja 79: partie 42, rozstrzygnięte 33, pozycje 3664, błąd 3.092, 1.6 min, 39 poz./s
+iteracja 80: partie 30, rozstrzygnięte 23, pozycje 2986, błąd 3.088, 1.6 min, 32 poz./s
+iteracja 81: partie 32, rozstrzygnięte 19, pozycje 3934, błąd 3.076, 1.5 min, 43 poz./s
+iteracja 82: partie 35, rozstrzygnięte 29, pozycje 3498, błąd 3.082, 1.6 min, 37 poz./s
+iteracja 83: partie 32, rozstrzygnięte 23, pozycje 3282, błąd 3.078, 1.5 min, 36 poz./s
+iteracja 84: partie 36, rozstrzygnięte 29, pozycje 3607, błąd 3.098, 1.6 min, 38 poz./s
+iteracja 85: partie 32, rozstrzygnięte 25, pozycje 3566, błąd 3.097, 1.5 min, 38 poz./s
+iteracja 86: partie 35, rozstrzygnięte 31, pozycje 3504, błąd 3.119, 1.5 min, 39 poz./s
+iteracja 87: partie 31, rozstrzygnięte 23, pozycje 3242, błąd 3.113, 1.6 min, 35 poz./s
+iteracja 88: partie 34, rozstrzygnięte 31, pozycje 3765, błąd 3.131, 1.5 min, 41 poz./s
+iteracja 89: partie 36, rozstrzygnięte 32, pozycje 3104, błąd 3.140, 1.5 min, 33 poz./s
+iteracja 90: partie 36, rozstrzygnięte 26, pozycje 3982, błąd 3.139, 1.6 min, 43 poz./s
+iteracja 91: partie 34, rozstrzygnięte 24, pozycje 3590, błąd 3.134, 1.5 min, 40 poz./s
+iteracja 92: partie 34, rozstrzygnięte 28, pozycje 3184, błąd 3.148, 1.5 min, 34 poz./s
+iteracja 93: partie 36, rozstrzygnięte 26, pozycje 3612, błąd 3.145, 1.5 min, 40 poz./s
+iteracja 94: partie 35, rozstrzygnięte 27, pozycje 3733, błąd 3.141, 1.5 min, 40 poz./s
+iteracja 95: partie 34, rozstrzygnięte 26, pozycje 3356, błąd 3.153, 1.5 min, 36 poz./s
+iteracja 96: partie 38, rozstrzygnięte 28, pozycje 4052, błąd 3.154, 1.6 min, 43 poz./s
+iteracja 97: partie 31, rozstrzygnięte 29, pozycje 3598, błąd 3.159, 1.5 min, 40 poz./s
+iteracja 98: partie 30, rozstrzygnięte 25, pozycje 2961, błąd 3.165, 1.5 min, 33 poz./s
+iteracja 99: partie 31, rozstrzygnięte 22, pozycje 3923, błąd 3.165, 1.5 min, 42 poz./s
+iteracja 100: partie 11, rozstrzygnięte 8, pozycje 1104, błąd 3.172, 1.7 min, 11 poz./s
+iteracja 101: partie 37, rozstrzygnięte 25, pozycje 4121, błąd 3.169, 1.2 min, 60 poz./s
+iteracja 102: partie 31, rozstrzygnięte 22, pozycje 3612, błąd 3.173, 1.1 min, 53 poz./s
+iteracja 103: partie 25, rozstrzygnięte 23, pozycje 2495, błąd 3.182, 1.5 min, 28 poz./s
+iteracja 104: partie 40, rozstrzygnięte 31, pozycje 4541, błąd 3.184, 1.7 min, 45 poz./s
+iteracja 105: partie 29, rozstrzygnięte 22, pozycje 3164, błąd 3.187, 1.7 min, 32 poz./s
+iteracja 106: partie 35, rozstrzygnięte 28, pozycje 3903, błąd 3.188, 1.6 min, 40 poz./s
+iteracja 107: partie 33, rozstrzygnięte 25, pozycje 3803, błąd 3.188, 1.6 min, 39 poz./s
+iteracja 108: partie 41, rozstrzygnięte 33, pozycje 3779, błąd 3.194, 1.6 min, 38 poz./s
+iteracja 109: partie 34, rozstrzygnięte 29, pozycje 3284, błąd 3.205, 1.6 min, 33 poz./s
+iteracja 110: partie 34, rozstrzygnięte 26, pozycje 3781, błąd 3.209, 1.7 min, 37 poz./s
+iteracja 111: partie 34, rozstrzygnięte 28, pozycje 3547, błąd 3.219, 1.7 min, 35 poz./s
+iteracja 112: partie 34, rozstrzygnięte 28, pozycje 3532, błąd 3.221, 1.7 min, 35 poz./s
+iteracja 113: partie 32, rozstrzygnięte 23, pozycje 3752, błąd 3.205, 1.7 min, 38 poz./s
+iteracja 114: partie 33, rozstrzygnięte 24, pozycje 3602, błąd 3.207, 1.7 min, 36 poz./s
+iteracja 115: partie 36, rozstrzygnięte 29, pozycje 3537, błąd 3.216, 1.7 min, 36 poz./s
+iteracja 116: partie 32, rozstrzygnięte 24, pozycje 2998, błąd 3.206, 1.7 min, 30 poz./s
+iteracja 117: partie 43, rozstrzygnięte 35, pozycje 4399, błąd 3.204, 1.6 min, 44 poz./s
+iteracja 118: partie 30, rozstrzygnięte 26, pozycje 3241, błąd 3.216, 1.6 min, 33 poz./s
+iteracja 119: partie 30, rozstrzygnięte 22, pozycje 3681, błąd 3.231, 1.7 min, 37 poz./s
+iteracja 120: partie 34, rozstrzygnięte 24, pozycje 3902, błąd 3.208, 1.6 min, 40 poz./s
+iteracja 121: partie 30, rozstrzygnięte 24, pozycje 3428, błąd 3.218, 1.7 min, 34 poz./s
+iteracja 122: partie 35, rozstrzygnięte 34, pozycje 3315, błąd 3.223, 1.7 min, 33 poz./s
+iteracja 123: partie 30, rozstrzygnięte 23, pozycje 3805, błąd 3.216, 1.6 min, 39 poz./s
+iteracja 124: partie 32, rozstrzygnięte 27, pozycje 3626, błąd 3.230, 1.6 min, 37 poz./s
+iteracja 125: partie 36, rozstrzygnięte 28, pozycje 3997, błąd 3.231, 2.5 min, 26 poz./s
+iteracja 126: partie 39, rozstrzygnięte 36, pozycje 3969, błąd 3.233, 2.0 min, 32 poz./s
+iteracja 127: partie 30, rozstrzygnięte 27, pozycje 2998, błąd 3.244, 2.2 min, 23 poz./s
+iteracja 128: partie 35, rozstrzygnięte 25, pozycje 3922, błąd 3.243, 2.1 min, 31 poz./s
+iteracja 129: partie 32, rozstrzygnięte 25, pozycje 3310, błąd 3.257, 1.8 min, 30 poz./s
+iteracja 130: partie 31, rozstrzygnięte 21, pozycje 3952, błąd 3.258, 1.8 min, 37 poz./s
+iteracja 131: partie 32, rozstrzygnięte 24, pozycje 3587, błąd 3.250, 1.7 min, 35 poz./s
+iteracja 132: partie 32, rozstrzygnięte 27, pozycje 3540, błąd 3.258, 1.7 min, 35 poz./s
+iteracja 133: partie 38, rozstrzygnięte 32, pozycje 3725, błąd 3.271, 1.8 min, 35 poz./s
+iteracja 134: partie 35, rozstrzygnięte 27, pozycje 3525, błąd 3.258, 2.0 min, 30 poz./s
+iteracja 135: partie 26, rozstrzygnięte 20, pozycje 3236, błąd 3.266, 1.7 min, 31 poz./s
+iteracja 136: partie 35, rozstrzygnięte 29, pozycje 3859, błąd 3.259, 1.6 min, 39 poz./s
+iteracja 137: partie 30, rozstrzygnięte 24, pozycje 3140, błąd 3.260, 1.7 min, 30 poz./s
+iteracja 138: partie 38, rozstrzygnięte 32, pozycje 4020, błąd 3.267, 2.3 min, 30 poz./s
+iteracja 139: partie 39, rozstrzygnięte 34, pozycje 3866, błąd 3.277, 2.1 min, 31 poz./s
+iteracja 140: partie 13, rozstrzygnięte 13, pozycje 1052, błąd 3.266, 2.1 min, 8 poz./s
+iteracja 141: partie 22, rozstrzygnięte 19, pozycje 1934, błąd 3.267, 1.2 min, 28 poz./s
+iteracja 142: partie 20, rozstrzygnięte 18, pozycje 1879, błąd 3.262, 1.2 min, 26 poz./s
+iteracja 143: partie 14, rozstrzygnięte 14, pozycje 1317, błąd 3.257, 1.3 min, 17 poz./s
+iteracja 144: partie 21, rozstrzygnięte 19, pozycje 2067, błąd 3.252, 1.4 min, 25 poz./s
+iteracja 145: partie 15, rozstrzygnięte 14, pozycje 1690, błąd 3.243, 1.4 min, 21 poz./s
+iteracja 146: partie 14, rozstrzygnięte 10, pozycje 1371, błąd 3.237, 1.5 min, 15 poz./s
+iteracja 147: partie 16, rozstrzygnięte 13, pozycje 1760, błąd 3.227, 1.5 min, 20 poz./s
+iteracja 148: partie 19, rozstrzygnięte 16, pozycje 1851, błąd 3.217, 1.4 min, 21 poz./s
+iteracja 149: partie 19, rozstrzygnięte 16, pozycje 1507, błąd 3.216, 1.4 min, 17 poz./s
+iteracja 150: partie 18, rozstrzygnięte 13, pozycje 2262, błąd 3.205, 1.5 min, 26 poz./s
+iteracja 151: partie 16, rozstrzygnięte 15, pozycje 1701, błąd 3.196, 1.3 min, 21 poz./s
+iteracja 152: partie 13, rozstrzygnięte 12, pozycje 1549, błąd 3.186, 1.3 min, 20 poz./s
+iteracja 153: partie 19, rozstrzygnięte 15, pozycje 2257, błąd 3.178, 1.3 min, 29 poz./s
+iteracja 154: partie 21, rozstrzygnięte 17, pozycje 2079, błąd 3.180, 1.3 min, 28 poz./s
+iteracja 155: partie 15, rozstrzygnięte 15, pozycje 1156, błąd 3.172, 1.3 min, 15 poz./s
+iteracja 156: partie 19, rozstrzygnięte 17, pozycje 2002, błąd 3.174, 1.3 min, 26 poz./s
+iteracja 157: partie 15, rozstrzygnięte 12, pozycje 1557, błąd 3.162, 1.3 min, 20 poz./s
+iteracja 158: partie 17, rozstrzygnięte 15, pozycje 2012, błąd 3.155, 1.3 min, 26 poz./s
+iteracja 159: partie 19, rozstrzygnięte 18, pozycje 1810, błąd 3.148, 1.3 min, 23 poz./s
+iteracja 160: partie 18, rozstrzygnięte 16, pozycje 1897, błąd 3.139, 1.3 min, 24 poz./s
+iteracja 161: partie 15, rozstrzygnięte 13, pozycje 1433, błąd 3.134, 1.3 min, 19 poz./s
+iteracja 162: partie 20, rozstrzygnięte 17, pozycje 2075, błąd 3.129, 1.3 min, 27 poz./s
+iteracja 164: partie 13, rozstrzygnięte 10, pozycje 1068, błąd 3.126, 2.0 min, 9 poz./s
+iteracja 165: partie 16, rozstrzygnięte 13, pozycje 1465, błąd 3.123, 1.2 min, 20 poz./s
+iteracja 166: partie 20, rozstrzygnięte 17, pozycje 2174, błąd 3.106, 1.2 min, 29 poz./s
+iteracja 167: partie 16, rozstrzygnięte 14, pozycje 1418, błąd 3.104, 1.3 min, 19 poz./s
+iteracja 168: partie 20, rozstrzygnięte 17, pozycje 1828, błąd 3.096, 1.3 min, 24 poz./s
+iteracja 169: partie 18, rozstrzygnięte 17, pozycje 1717, błąd 3.088, 1.3 min, 23 poz./s
+iteracja 170: partie 18, rozstrzygnięte 15, pozycje 1865, błąd 3.082, 1.3 min, 25 poz./s
+iteracja 171: partie 14, rozstrzygnięte 11, pozycje 1348, błąd 3.077, 1.3 min, 18 poz./s
+iteracja 172: partie 18, rozstrzygnięte 14, pozycje 1992, błąd 3.061, 1.3 min, 26 poz./s
+iteracja 173: partie 16, rozstrzygnięte 16, pozycje 1685, błąd 3.058, 1.2 min, 23 poz./s
+iteracja 174: partie 11, rozstrzygnięte 8, pozycje 1306, błąd 3.057, 1.2 min, 17 poz./s
+iteracja 175: partie 17, rozstrzygnięte 14, pozycje 2292, błąd 3.045, 1.2 min, 31 poz./s
+iteracja 176: partie 16, rozstrzygnięte 12, pozycje 1793, błąd 3.039, 1.3 min, 24 poz./s
+iteracja 177: partie 14, rozstrzygnięte 12, pozycje 1534, błąd 3.031, 1.2 min, 21 poz./s
+iteracja 178: partie 15, rozstrzygnięte 12, pozycje 1763, błąd 3.030, 1.2 min, 24 poz./s
+iteracja 179: partie 16, rozstrzygnięte 16, pozycje 1794, błąd 3.031, 1.2 min, 24 poz./s
+iteracja 180: partie 15, rozstrzygnięte 14, pozycje 1717, błąd 3.022, 1.2 min, 23 poz./s
+iteracja 181: partie 15, rozstrzygnięte 12, pozycje 1506, błąd 3.016, 1.2 min, 20 poz./s
+iteracja 182: partie 16, rozstrzygnięte 12, pozycje 2152, błąd 3.001, 1.3 min, 28 poz./s
+iteracja 183: partie 14, rozstrzygnięte 13, pozycje 1028, błąd 3.003, 1.9 min, 9 poz./s
+iteracja 184: partie 12, rozstrzygnięte 10, pozycje 1903, błąd 2.994, 1.1 min, 29 poz./s
+iteracja 185: partie 17, rozstrzygnięte 15, pozycje 1466, błąd 2.987, 1.1 min, 22 poz./s
+iteracja 186: partie 16, rozstrzygnięte 12, pozycje 1770, błąd 2.978, 1.2 min, 24 poz./s
+iteracja 187: partie 19, rozstrzygnięte 15, pozycje 2178, błąd 2.979, 1.3 min, 28 poz./s
+iteracja 188: partie 15, rozstrzygnięte 14, pozycje 1415, błąd 2.963, 1.3 min, 18 poz./s
+iteracja 189: partie 18, rozstrzygnięte 15, pozycje 2313, błąd 2.956, 1.3 min, 31 poz./s
+iteracja 190: partie 11, rozstrzygnięte 10, pozycje 1272, błąd 2.952, 1.3 min, 17 poz./s
+iteracja 191: partie 18, rozstrzygnięte 14, pozycje 2053, błąd 2.939, 1.3 min, 27 poz./s
+iteracja 192: partie 14, rozstrzygnięte 11, pozycje 1675, błąd 2.935, 1.3 min, 22 poz./s
+iteracja 193: partie 16, rozstrzygnięte 14, pozycje 1982, błąd 2.927, 1.3 min, 26 poz./s
+iteracja 194: partie 14, rozstrzygnięte 7, pozycje 1461, błąd 2.923, 1.3 min, 19 poz./s
+iteracja 195: partie 14, rozstrzygnięte 11, pozycje 1632, błąd 2.916, 1.3 min, 21 poz./s
+iteracja 196: partie 17, rozstrzygnięte 16, pozycje 1682, błąd 2.910, 1.3 min, 22 poz./s
+iteracja 197: partie 17, rozstrzygnięte 12, pozycje 2184, błąd 2.897, 1.3 min, 29 poz./s
+iteracja 198: partie 19, rozstrzygnięte 17, pozycje 1783, błąd 2.896, 1.3 min, 24 poz./s
+iteracja 199: partie 14, rozstrzygnięte 12, pozycje 1657, błąd 2.889, 1.3 min, 22 poz./s
+iteracja 200: partie 21, rozstrzygnięte 14, pozycje 2137, błąd 2.887, 1.4 min, 25 poz./s
+iteracja 201: partie 12, rozstrzygnięte 10, pozycje 1419, błąd 2.891, 1.1 min, 21 poz./s
+iteracja 202: partie 14, rozstrzygnięte 12, pozycje 1654, błąd 2.883, 1.2 min, 22 poz./s
+iteracja 203: partie 17, rozstrzygnięte 14, pozycje 1736, błąd 2.881, 1.3 min, 23 poz./s
+iteracja 204: partie 13, rozstrzygnięte 10, pozycje 1792, błąd 2.884, 1.3 min, 24 poz./s
+iteracja 205: partie 14, rozstrzygnięte 11, pozycje 1537, błąd 2.889, 1.2 min, 21 poz./s
+iteracja 206: partie 15, rozstrzygnięte 14, pozycje 2040, błąd 2.885, 1.3 min, 27 poz./s
+iteracja 207: partie 16, rozstrzygnięte 12, pozycje 1779, błąd 2.888, 1.3 min, 22 poz./s
+iteracja 208: partie 14, rozstrzygnięte 12, pozycje 1519, błąd 2.890, 1.3 min, 20 poz./s
+iteracja 209: partie 23, rozstrzygnięte 21, pozycje 2187, błąd 2.892, 1.3 min, 29 poz./s
+iteracja 210: partie 14, rozstrzygnięte 13, pozycje 1405, błąd 2.889, 1.3 min, 18 poz./s
+iteracja 211: partie 19, rozstrzygnięte 14, pozycje 2115, błąd 2.892, 1.3 min, 27 poz./s
+iteracja 212: partie 16, rozstrzygnięte 15, pozycje 1658, błąd 2.900, 1.3 min, 22 poz./s
+iteracja 213: partie 14, rozstrzygnięte 11, pozycje 1537, błąd 2.895, 1.3 min, 20 poz./s
+iteracja 214: partie 18, rozstrzygnięte 15, pozycje 1729, błąd 2.900, 1.3 min, 23 poz./s
+iteracja 215: partie 20, rozstrzygnięte 19, pozycje 2030, błąd 2.901, 1.3 min, 27 poz./s
+iteracja 216: partie 16, rozstrzygnięte 15, pozycje 1791, błąd 2.902, 1.3 min, 23 poz./s
+iteracja 217: partie 13, rozstrzygnięte 11, pozycje 1768, błąd 2.896, 1.3 min, 23 poz./s
+iteracja 218: partie 12, rozstrzygnięte 11, pozycje 1273, błąd 2.899, 1.3 min, 17 poz./s
+iteracja 219: partie 13, rozstrzygnięte 10, pozycje 1875, błąd 2.897, 1.3 min, 24 poz./s
+iteracja 220: partie 16, rozstrzygnięte 15, pozycje 1837, błąd 2.898, 1.3 min, 24 poz./s
+iteracja 221: partie 16, rozstrzygnięte 12, pozycje 2004, błąd 2.889, 1.3 min, 26 poz./s
+iteracja 222: partie 14, rozstrzygnięte 10, pozycje 1596, błąd 2.898, 1.3 min, 21 poz./s
+iteracja 223: partie 15, rozstrzygnięte 11, pozycje 1950, błąd 2.895, 1.3 min, 26 poz./s
+iteracja 224: partie 14, rozstrzygnięte 13, pozycje 1810, błąd 2.900, 1.3 min, 24 poz./s
+iteracja 225: partie 19, rozstrzygnięte 19, pozycje 1773, błąd 2.901, 1.3 min, 23 poz./s
+iteracja 226: partie 14, rozstrzygnięte 12, pozycje 1459, błąd 2.901, 1.3 min, 19 poz./s
+iteracja 227: partie 15, rozstrzygnięte 13, pozycje 2200, błąd 2.901, 1.3 min, 29 poz./s
+iteracja 228: partie 14, rozstrzygnięte 10, pozycje 1609, błąd 2.904, 1.3 min, 20 poz./s
+iteracja 229: partie 12, rozstrzygnięte 9, pozycje 1500, błąd 2.901, 1.3 min, 19 poz./s
+iteracja 230: partie 19, rozstrzygnięte 14, pozycje 2293, błąd 2.897, 1.3 min, 30 poz./s
+iteracja 231: partie 15, rozstrzygnięte 13, pozycje 1539, błąd 2.897, 1.3 min, 20 poz./s
+iteracja 232: partie 15, rozstrzygnięte 13, pozycje 1718, błąd 2.899, 1.3 min, 23 poz./s
+iteracja 233: partie 11, rozstrzygnięte 8, pozycje 1400, błąd 2.898, 1.3 min, 18 poz./s
+iteracja 234: partie 16, rozstrzygnięte 11, pozycje 2139, błąd 2.897, 1.3 min, 28 poz./s
+iteracja 235: partie 15, rozstrzygnięte 12, pozycje 1980, błąd 2.895, 1.3 min, 25 poz./s
+iteracja 236: partie 15, rozstrzygnięte 12, pozycje 1909, błąd 2.894, 1.3 min, 25 poz./s
+iteracja 237: partie 14, rozstrzygnięte 10, pozycje 1536, błąd 2.898, 1.3 min, 20 poz./s
+iteracja 238: partie 16, rozstrzygnięte 15, pozycje 1774, błąd 2.892, 1.3 min, 24 poz./s
+iteracja 239: partie 16, rozstrzygnięte 14, pozycje 1859, błąd 2.893, 1.3 min, 24 poz./s
+iteracja 240: partie 16, rozstrzygnięte 13, pozycje 1974, błąd 2.905, 1.3 min, 26 poz./s
+iteracja 241: partie 17, rozstrzygnięte 14, pozycje 1947, błąd 2.895, 1.3 min, 25 poz./s
+iteracja 242: partie 11, rozstrzygnięte 10, pozycje 1210, błąd 2.897, 1.3 min, 16 poz./s
+iteracja 243: partie 21, rozstrzygnięte 16, pozycje 2189, błąd 2.909, 1.3 min, 29 poz./s
+iteracja 244: partie 12, rozstrzygnięte 10, pozycje 1348, błąd 2.902, 1.3 min, 17 poz./s
+iteracja 245: partie 15, rozstrzygnięte 12, pozycje 1906, błąd 2.903, 1.3 min, 24 poz./s
+iteracja 246: partie 17, rozstrzygnięte 15, pozycje 1797, błąd 2.904, 1.2 min, 24 poz./s
+iteracja 247: partie 12, rozstrzygnięte 9, pozycje 1583, błąd 2.910, 1.3 min, 21 poz./s
+iteracja 248: partie 21, rozstrzygnięte 18, pozycje 2512, błąd 2.906, 1.3 min, 33 poz./s
+iteracja 249: partie 13, rozstrzygnięte 11, pozycje 1152, błąd 2.903, 1.3 min, 15 poz./s
+iteracja 250: partie 17, rozstrzygnięte 15, pozycje 1855, błąd 2.905, 1.3 min, 24 poz./s
+iteracja 251: partie 12, rozstrzygnięte 10, pozycje 1750, błąd 2.906, 1.3 min, 23 poz./s
+iteracja 252: partie 12, rozstrzygnięte 8, pozycje 1612, błąd 2.901, 1.3 min, 21 poz./s
+iteracja 253: partie 14, rozstrzygnięte 9, pozycje 2127, błąd 2.905, 1.2 min, 28 poz./s
+iteracja 254: partie 12, rozstrzygnięte 10, pozycje 1250, błąd 2.910, 1.3 min, 17 poz./s
+iteracja 255: partie 17, rozstrzygnięte 15, pozycje 2386, błąd 2.904, 1.3 min, 30 poz./s
+iteracja 256: partie 18, rozstrzygnięte 16, pozycje 2086, błąd 2.905, 1.2 min, 28 poz./s
+iteracja 257: partie 8, rozstrzygnięte 7, pozycje 1089, błąd 2.907, 1.3 min, 14 poz./s
+iteracja 258: partie 17, rozstrzygnięte 12, pozycje 2271, błąd 2.903, 1.3 min, 30 poz./s
+iteracja 259: partie 13, rozstrzygnięte 11, pozycje 1776, błąd 2.903, 1.2 min, 24 poz./s
+iteracja 260: partie 15, rozstrzygnięte 13, pozycje 2068, błąd 2.915, 1.2 min, 28 poz./s
+iteracja 261: partie 9, rozstrzygnięte 9, pozycje 1236, błąd 2.903, 1.3 min, 16 poz./s
+iteracja 262: partie 14, rozstrzygnięte 11, pozycje 2253, błąd 2.905, 1.3 min, 30 poz./s
+iteracja 263: partie 13, rozstrzygnięte 11, pozycje 1357, błąd 2.900, 1.3 min, 17 poz./s
+iteracja 264: partie 17, rozstrzygnięte 15, pozycje 2233, błąd 2.905, 1.3 min, 30 poz./s
+iteracja 265: partie 14, rozstrzygnięte 13, pozycje 1873, błąd 2.903, 1.3 min, 25 poz./s
+iteracja 266: partie 14, rozstrzygnięte 11, pozycje 1661, błąd 2.903, 1.3 min, 21 poz./s
+iteracja 267: partie 15, rozstrzygnięte 12, pozycje 1396, błąd 2.895, 1.2 min, 19 poz./s
+iteracja 268: partie 12, rozstrzygnięte 10, pozycje 1845, błąd 2.900, 1.2 min, 25 poz./s
+iteracja 269: partie 16, rozstrzygnięte 13, pozycje 2197, błąd 2.898, 1.3 min, 29 poz./s
+iteracja 270: partie 13, rozstrzygnięte 13, pozycje 1323, błąd 2.899, 1.3 min, 17 poz./s
+iteracja 271: partie 18, rozstrzygnięte 16, pozycje 2306, błąd 2.901, 1.3 min, 30 poz./s
+iteracja 272: partie 11, rozstrzygnięte 11, pozycje 1039, błąd 2.898, 1.3 min, 14 poz./s
+iteracja 273: partie 18, rozstrzygnięte 14, pozycje 2161, błąd 2.891, 1.3 min, 29 poz./s
+iteracja 274: partie 13, rozstrzygnięte 7, pozycje 1717, błąd 2.887, 1.3 min, 23 poz./s
+iteracja 275: partie 13, rozstrzygnięte 11, pozycje 1712, błąd 2.901, 1.2 min, 23 poz./s
+iteracja 276: partie 11, rozstrzygnięte 11, pozycje 1887, błąd 2.890, 1.2 min, 26 poz./s
+iteracja 277: partie 14, rozstrzygnięte 13, pozycje 1592, błąd 2.896, 1.3 min, 21 poz./s
+iteracja 278: partie 15, rozstrzygnięte 12, pozycje 2409, błąd 2.887, 1.3 min, 32 poz./s
+iteracja 279: partie 13, rozstrzygnięte 11, pozycje 1389, błąd 2.899, 1.3 min, 18 poz./s
+iteracja 280: partie 14, rozstrzygnięte 9, pozycje 1901, błąd 2.894, 1.3 min, 24 poz./s
+iteracja 281: partie 12, rozstrzygnięte 12, pozycje 1460, błąd 2.888, 1.3 min, 19 poz./s
+iteracja 282: partie 18, rozstrzygnięte 12, pozycje 2241, błąd 2.886, 1.3 min, 29 poz./s
+iteracja 283: partie 10, rozstrzygnięte 4, pozycje 1579, błąd 2.877, 1.3 min, 21 poz./s
+iteracja 284: partie 16, rozstrzygnięte 13, pozycje 2259, błąd 2.889, 1.3 min, 30 poz./s
+iteracja 285: partie 15, rozstrzygnięte 14, pozycje 1275, błąd 2.886, 1.3 min, 16 poz./s
+iteracja 286: partie 10, rozstrzygnięte 7, pozycje 1604, błąd 2.882, 1.3 min, 20 poz./s
+iteracja 287: partie 16, rozstrzygnięte 8, pozycje 2332, błąd 2.880, 1.3 min, 31 poz./s
+iteracja 288: partie 12, rozstrzygnięte 8, pozycje 1327, błąd 2.881, 1.3 min, 17 poz./s
+iteracja 289: partie 14, rozstrzygnięte 12, pozycje 2169, błąd 2.881, 1.3 min, 28 poz./s
+iteracja 290: partie 12, rozstrzygnięte 9, pozycje 1708, błąd 2.887, 1.3 min, 22 poz./s
+iteracja 291: partie 13, rozstrzygnięte 12, pozycje 1430, błąd 2.887, 1.3 min, 18 poz./s
+iteracja 292: partie 21, rozstrzygnięte 18, pozycje 2290, błąd 2.886, 1.3 min, 30 poz./s
+iteracja 293: partie 15, rozstrzygnięte 13, pozycje 1654, błąd 2.891, 1.3 min, 21 poz./s
+iteracja 294: partie 18, rozstrzygnięte 15, pozycje 1899, błąd 2.894, 1.3 min, 25 poz./s
+iteracja 295: partie 16, rozstrzygnięte 14, pozycje 1782, błąd 2.899, 1.3 min, 23 poz./s
+iteracja 296: partie 10, rozstrzygnięte 8, pozycje 1464, błąd 2.901, 1.3 min, 19 poz./s
+iteracja 297: partie 16, rozstrzygnięte 14, pozycje 1809, błąd 2.896, 1.3 min, 24 poz./s
+iteracja 298: partie 12, rozstrzygnięte 9, pozycje 1825, błąd 2.887, 1.3 min, 24 poz./s
+iteracja 299: partie 13, rozstrzygnięte 10, pozycje 1915, błąd 2.887, 1.2 min, 26 poz./s
+iteracja 300: partie 12, rozstrzygnięte 7, pozycje 2029, błąd 2.885, 1.2 min, 27 poz./s
+iteracja 301: partie 11, rozstrzygnięte 11, pozycje 1137, błąd 2.885, 1.3 min, 15 poz./s
+iteracja 302: partie 8, rozstrzygnięte 6, pozycje 1457, błąd 2.883, 1.3 min, 19 poz./s
+iteracja 303: partie 17, rozstrzygnięte 9, pozycje 2606, błąd 2.880, 1.3 min, 34 poz./s
+iteracja 304: partie 16, rozstrzygnięte 13, pozycje 1949, błąd 2.882, 1.3 min, 25 poz./s
+iteracja 305: partie 13, rozstrzygnięte 10, pozycje 1515, błąd 2.883, 1.3 min, 20 poz./s
+iteracja 306: partie 10, rozstrzygnięte 6, pozycje 1418, błąd 2.878, 1.3 min, 19 poz./s
+iteracja 307: partie 15, rozstrzygnięte 12, pozycje 1967, błąd 2.879, 1.3 min, 26 poz./s
+iteracja 308: partie 18, rozstrzygnięte 17, pozycje 2087, błąd 2.883, 1.3 min, 28 poz./s
+iteracja 309: partie 13, rozstrzygnięte 11, pozycje 1394, błąd 2.889, 1.2 min, 19 poz./s
+iteracja 310: partie 14, rozstrzygnięte 8, pozycje 2003, błąd 2.890, 1.3 min, 27 poz./s
+iteracja 311: partie 16, rozstrzygnięte 14, pozycje 1791, błąd 2.881, 1.3 min, 23 poz./s
+iteracja 312: partie 14, rozstrzygnięte 9, pozycje 1574, błąd 2.883, 1.3 min, 21 poz./s
+iteracja 313: partie 12, rozstrzygnięte 9, pozycje 1694, błąd 2.879, 1.3 min, 22 poz./s
+iteracja 314: partie 13, rozstrzygnięte 9, pozycje 2175, błąd 2.884, 1.3 min, 28 poz./s
+iteracja 315: partie 13, rozstrzygnięte 10, pozycje 1383, błąd 2.883, 1.3 min, 18 poz./s
+iteracja 316: partie 12, rozstrzygnięte 8, pozycje 1822, błąd 2.874, 1.3 min, 24 poz./s
+iteracja 317: partie 12, rozstrzygnięte 7, pozycje 1696, błąd 2.881, 1.3 min, 22 poz./s
+iteracja 318: partie 13, rozstrzygnięte 7, pozycje 1919, błąd 2.881, 1.3 min, 25 poz./s
+iteracja 319: partie 11, rozstrzygnięte 6, pozycje 2100, błąd 2.876, 1.2 min, 28 poz./s
+iteracja 320: partie 13, rozstrzygnięte 11, pozycje 1543, błąd 2.878, 1.3 min, 20 poz./s
+iteracja 321: partie 13, rozstrzygnięte 10, pozycje 1864, błąd 2.872, 1.3 min, 24 poz./s
+iteracja 322: partie 12, rozstrzygnięte 9, pozycje 1837, błąd 2.875, 1.3 min, 23 poz./s
+iteracja 323: partie 14, rozstrzygnięte 13, pozycje 1672, błąd 2.871, 1.3 min, 22 poz./s
+iteracja 324: partie 10, rozstrzygnięte 4, pozycje 1407, błąd 2.871, 1.3 min, 18 poz./s
+iteracja 325: partie 15, rozstrzygnięte 10, pozycje 1765, błąd 2.874, 1.3 min, 23 poz./s
+iteracja 326: partie 20, rozstrzygnięte 16, pozycje 2389, błąd 2.869, 1.2 min, 32 poz./s
+iteracja 327: partie 12, rozstrzygnięte 11, pozycje 1088, błąd 2.875, 1.3 min, 14 poz./s
+iteracja 328: partie 15, rozstrzygnięte 11, pozycje 1962, błąd 2.870, 1.3 min, 26 poz./s
+iteracja 329: partie 14, rozstrzygnięte 10, pozycje 1841, błąd 2.875, 1.3 min, 24 poz./s
+iteracja 330: partie 10, rozstrzygnięte 7, pozycje 1356, błąd 2.870, 1.3 min, 17 poz./s
+iteracja 331: partie 15, rozstrzygnięte 12, pozycje 1971, błąd 2.868, 1.3 min, 26 poz./s
+iteracja 332: partie 12, rozstrzygnięte 7, pozycje 1937, błąd 2.867, 1.2 min, 26 poz./s
+iteracja 333: partie 12, rozstrzygnięte 10, pozycje 1393, błąd 2.866, 1.3 min, 18 poz./s
+iteracja 334: partie 10, rozstrzygnięte 7, pozycje 1387, błąd 2.865, 1.3 min, 18 poz./s
+iteracja 335: partie 15, rozstrzygnięte 10, pozycje 2327, błąd 2.870, 1.3 min, 31 poz./s
+iteracja 336: partie 19, rozstrzygnięte 17, pozycje 1987, błąd 2.866, 1.3 min, 26 poz./s
+iteracja 337: partie 10, rozstrzygnięte 9, pozycje 1044, błąd 2.872, 1.3 min, 14 poz./s
+iteracja 338: partie 15, rozstrzygnięte 9, pozycje 2097, błąd 2.871, 1.3 min, 28 poz./s
+iteracja 339: partie 12, rozstrzygnięte 9, pozycje 1439, błąd 2.873, 1.3 min, 19 poz./s
+iteracja 340: partie 13, rozstrzygnięte 11, pozycje 1804, błąd 2.875, 1.3 min, 23 poz./s
+iteracja 341: partie 11, rozstrzygnięte 8, pozycje 1611, błąd 2.872, 1.3 min, 21 poz./s
+iteracja 342: partie 11, rozstrzygnięte 9, pozycje 1470, błąd 2.877, 1.3 min, 19 poz./s
+iteracja 343: partie 8, rozstrzygnięte 6, pozycje 1396, błąd 2.876, 1.3 min, 18 poz./s
+iteracja 344: partie 14, rozstrzygnięte 11, pozycje 2384, błąd 2.872, 1.3 min, 30 poz./s
+iteracja 345: partie 11, rozstrzygnięte 9, pozycje 1644, błąd 2.868, 1.3 min, 21 poz./s
+iteracja 346: partie 10, rozstrzygnięte 8, pozycje 1609, błąd 2.873, 1.3 min, 21 poz./s
+iteracja 347: partie 12, rozstrzygnięte 8, pozycje 2093, błąd 2.871, 1.3 min, 28 poz./s
+iteracja 348: partie 14, rozstrzygnięte 12, pozycje 1693, błąd 2.871, 1.3 min, 22 poz./s
+iteracja 349: partie 9, rozstrzygnięte 9, pozycje 1302, błąd 2.871, 1.3 min, 17 poz./s
+iteracja 350: partie 16, rozstrzygnięte 9, pozycje 2395, błąd 2.868, 1.2 min, 32 poz./s
+iteracja 351: partie 13, rozstrzygnięte 10, pozycje 1654, błąd 2.870, 1.3 min, 22 poz./s
+iteracja 352: partie 8, rozstrzygnięte 6, pozycje 1152, błąd 2.866, 1.3 min, 15 poz./s
+iteracja 353: partie 11, rozstrzygnięte 9, pozycje 1787, błąd 2.856, 1.3 min, 23 poz./s
+iteracja 354: partie 15, rozstrzygnięte 10, pozycje 2224, błąd 2.864, 1.3 min, 29 poz./s
+iteracja 355: partie 14, rozstrzygnięte 12, pozycje 1539, błąd 2.865, 1.3 min, 20 poz./s
+iteracja 356: partie 12, rozstrzygnięte 10, pozycje 1529, błąd 2.868, 1.3 min, 20 poz./s
+iteracja 357: partie 15, rozstrzygnięte 12, pozycje 2024, błąd 2.878, 1.3 min, 26 poz./s
+iteracja 358: partie 14, rozstrzygnięte 13, pozycje 1846, błąd 2.865, 1.3 min, 24 poz./s
+iteracja 359: partie 9, rozstrzygnięte 6, pozycje 1387, błąd 2.875, 1.3 min, 18 poz./s
+iteracja 360: partie 13, rozstrzygnięte 9, pozycje 1765, błąd 2.871, 1.3 min, 23 poz./s
+iteracja 361: partie 14, rozstrzygnięte 11, pozycje 1942, błąd 2.873, 1.3 min, 26 poz./s
+iteracja 362: partie 11, rozstrzygnięte 9, pozycje 1358, błąd 2.877, 1.3 min, 18 poz./s
+iteracja 363: partie 9, rozstrzygnięte 6, pozycje 1747, błąd 2.872, 1.3 min, 23 poz./s
+iteracja 364: partie 13, rozstrzygnięte 8, pozycje 1744, błąd 2.867, 1.3 min, 23 poz./s
+iteracja 365: partie 11, rozstrzygnięte 6, pozycje 1611, błąd 2.868, 1.3 min, 21 poz./s
+iteracja 366: partie 17, rozstrzygnięte 13, pozycje 2033, błąd 2.866, 1.3 min, 26 poz./s
+iteracja 367: partie 8, rozstrzygnięte 7, pozycje 1021, błąd 2.864, 1.3 min, 13 poz./s
+iteracja 368: partie 14, rozstrzygnięte 10, pozycje 2370, błąd 2.867, 1.3 min, 31 poz./s
+iteracja 369: partie 10, rozstrzygnięte 7, pozycje 1325, błąd 2.869, 1.3 min, 17 poz./s
+iteracja 370: partie 8, rozstrzygnięte 4, pozycje 1526, błąd 2.860, 1.3 min, 20 poz./s
+iteracja 371: partie 14, rozstrzygnięte 7, pozycje 2452, błąd 2.861, 1.3 min, 32 poz./s
+iteracja 372: partie 8, rozstrzygnięte 6, pozycje 1004, błąd 2.856, 1.3 min, 13 poz./s
+iteracja 373: partie 17, rozstrzygnięte 16, pozycje 2285, błąd 2.862, 1.2 min, 31 poz./s
+iteracja 374: partie 10, rozstrzygnięte 6, pozycje 1424, błąd 2.866, 1.3 min, 18 poz./s
+iteracja 375: partie 12, rozstrzygnięte 8, pozycje 1769, błąd 2.868, 1.3 min, 22 poz./s
+iteracja 376: partie 8, rozstrzygnięte 6, pozycje 1358, błąd 2.868, 1.7 min, 13 poz./s
+iteracja 377: partie 13, rozstrzygnięte 8, pozycje 2024, błąd 2.868, 1.2 min, 29 poz./s
+iteracja 378: partie 10, rozstrzygnięte 7, pozycje 1555, błąd 2.866, 1.3 min, 20 poz./s
+iteracja 379: partie 13, rozstrzygnięte 7, pozycje 2220, błąd 2.865, 1.3 min, 29 poz./s
+iteracja 380: partie 10, rozstrzygnięte 9, pozycje 1592, błąd 2.865, 1.3 min, 21 poz./s
+iteracja 381: partie 9, rozstrzygnięte 5, pozycje 1683, błąd 2.864, 1.3 min, 22 poz./s
+iteracja 382: partie 12, rozstrzygnięte 8, pozycje 1933, błąd 2.857, 1.2 min, 26 poz./s
+iteracja 383: partie 10, rozstrzygnięte 7, pozycje 1283, błąd 2.862, 1.2 min, 17 poz./s
+iteracja 384: partie 17, rozstrzygnięte 14, pozycje 2371, błąd 2.860, 1.3 min, 31 poz./s
+iteracja 385: partie 10, rozstrzygnięte 7, pozycje 1432, błąd 2.866, 1.3 min, 19 poz./s
+iteracja 386: partie 16, rozstrzygnięte 14, pozycje 1678, błąd 2.862, 1.3 min, 22 poz./s
+iteracja 387: partie 11, rozstrzygnięte 7, pozycje 1736, błąd 2.858, 1.3 min, 22 poz./s
+iteracja 388: partie 11, rozstrzygnięte 6, pozycje 1735, błąd 2.863, 1.3 min, 23 poz./s
+iteracja 389: partie 13, rozstrzygnięte 11, pozycje 1784, błąd 2.868, 1.3 min, 23 poz./s
+iteracja 390: partie 14, rozstrzygnięte 13, pozycje 1692, błąd 2.865, 1.2 min, 23 poz./s
+iteracja 391: partie 12, rozstrzygnięte 10, pozycje 1708, błąd 2.871, 1.3 min, 22 poz./s
+iteracja 392: partie 15, rozstrzygnięte 12, pozycje 1989, błąd 2.873, 1.3 min, 26 poz./s
+iteracja 393: partie 11, rozstrzygnięte 9, pozycje 1447, błąd 2.876, 1.3 min, 18 poz./s
+iteracja 394: partie 14, rozstrzygnięte 9, pozycje 1971, błąd 2.871, 1.3 min, 25 poz./s
+iteracja 395: partie 12, rozstrzygnięte 10, pozycje 1596, błąd 2.872, 1.3 min, 21 poz./s
+iteracja 396: partie 9, rozstrzygnięte 5, pozycje 1468, błąd 2.873, 1.3 min, 19 poz./s
+iteracja 397: partie 11, rozstrzygnięte 7, pozycje 1941, błąd 2.863, 1.3 min, 26 poz./s
+iteracja 398: partie 10, rozstrzygnięte 7, pozycje 1527, błąd 2.870, 1.3 min, 20 poz./s
+iteracja 399: partie 14, rozstrzygnięte 11, pozycje 2218, błąd 2.867, 1.3 min, 30 poz./s
+iteracja 400: partie 11, rozstrzygnięte 9, pozycje 1661, błąd 2.860, 1.3 min, 22 poz./s
+iteracja 401: partie 11, rozstrzygnięte 8, pozycje 1737, błąd 2.853, 1.3 min, 22 poz./s
+iteracja 402: partie 10, rozstrzygnięte 7, pozycje 1507, błąd 2.865, 1.3 min, 19 poz./s
+iteracja 403: partie 11, rozstrzygnięte 7, pozycje 1717, błąd 2.867, 1.3 min, 23 poz./s
+iteracja 404: partie 10, rozstrzygnięte 7, pozycje 1602, błąd 2.867, 1.3 min, 21 poz./s
+iteracja 405: partie 16, rozstrzygnięte 13, pozycje 2206, błąd 2.862, 1.3 min, 29 poz./s
+iteracja 406: partie 19, rozstrzygnięte 18, pozycje 1811, błąd 2.869, 1.3 min, 23 poz./s
+iteracja 407: partie 9, rozstrzygnięte 7, pozycje 1164, błąd 2.864, 1.3 min, 15 poz./s
+iteracja 408: partie 11, rozstrzygnięte 5, pozycje 2081, błąd 2.863, 1.3 min, 28 poz./s
+iteracja 409: partie 11, rozstrzygnięte 11, pozycje 1097, błąd 2.871, 2.6 min, 7 poz./s
+iteracja 410: partie 11, rozstrzygnięte 6, pozycje 2451, błąd 2.862, 1.3 min, 32 poz./s
+iteracja 411: partie 14, rozstrzygnięte 7, pozycje 2054, błąd 2.851, 1.3 min, 27 poz./s
+iteracja 412: partie 11, rozstrzygnięte 9, pozycje 1613, błąd 2.852, 1.3 min, 21 poz./s
+iteracja 413: partie 9, rozstrzygnięte 7, pozycje 1439, błąd 2.854, 1.3 min, 18 poz./s
+iteracja 414: partie 12, rozstrzygnięte 7, pozycje 1831, błąd 2.851, 1.3 min, 24 poz./s
+iteracja 415: partie 12, rozstrzygnięte 11, pozycje 1681, błąd 2.857, 1.3 min, 22 poz./s
+iteracja 416: partie 16, rozstrzygnięte 13, pozycje 1835, błąd 2.860, 1.3 min, 24 poz./s
+iteracja 417: partie 12, rozstrzygnięte 9, pozycje 1854, błąd 2.851, 1.3 min, 24 poz./s
+iteracja 418: partie 14, rozstrzygnięte 9, pozycje 1871, błąd 2.858, 1.3 min, 25 poz./s
+iteracja 419: partie 8, rozstrzygnięte 7, pozycje 1139, błąd 2.856, 1.3 min, 15 poz./s
+iteracja 420: partie 11, rozstrzygnięte 8, pozycje 2042, błąd 2.853, 1.3 min, 27 poz./s
+iteracja 421: partie 10, rozstrzygnięte 8, pozycje 1498, błąd 2.863, 1.3 min, 19 poz./s
+iteracja 422: partie 13, rozstrzygnięte 9, pozycje 2360, błąd 2.859, 1.3 min, 31 poz./s
+iteracja 423: partie 9, rozstrzygnięte 7, pozycje 1203, błąd 2.855, 1.3 min, 16 poz./s
+iteracja 424: partie 14, rozstrzygnięte 9, pozycje 2363, błąd 2.852, 1.3 min, 31 poz./s
+iteracja 425: partie 7, rozstrzygnięte 7, pozycje 1021, błąd 2.860, 2.1 min, 8 poz./s
+iteracja 426: partie 11, rozstrzygnięte 7, pozycje 2002, błąd 2.868, 1.1 min, 29 poz./s
+iteracja 427: partie 10, rozstrzygnięte 7, pozycje 1920, błąd 2.852, 1.3 min, 25 poz./s
+iteracja 428: partie 6, rozstrzygnięte 2, pozycje 1144, błąd 2.859, 1.3 min, 15 poz./s
+iteracja 429: partie 19, rozstrzygnięte 14, pozycje 2552, błąd 2.855, 1.3 min, 34 poz./s
+iteracja 430: partie 10, rozstrzygnięte 8, pozycje 1351, błąd 2.865, 1.3 min, 17 poz./s
+iteracja 431: partie 12, rozstrzygnięte 11, pozycje 1764, błąd 2.855, 1.3 min, 24 poz./s
+iteracja 432: partie 12, rozstrzygnięte 8, pozycje 1955, błąd 2.859, 1.3 min, 26 poz./s
+iteracja 433: partie 11, rozstrzygnięte 8, pozycje 1498, błąd 2.857, 1.3 min, 20 poz./s
+iteracja 434: partie 14, rozstrzygnięte 11, pozycje 1982, błąd 2.863, 1.3 min, 26 poz./s
+iteracja 435: partie 8, rozstrzygnięte 7, pozycje 1049, błąd 2.868, 1.3 min, 14 poz./s
+iteracja 436: partie 16, rozstrzygnięte 11, pozycje 2553, błąd 2.863, 1.3 min, 34 poz./s
+iteracja 437: partie 11, rozstrzygnięte 9, pozycje 1226, błąd 2.868, 1.3 min, 16 poz./s
+iteracja 438: partie 10, rozstrzygnięte 6, pozycje 1792, błąd 2.869, 1.3 min, 24 poz./s
+iteracja 439: partie 15, rozstrzygnięte 12, pozycje 2357, błąd 2.865, 1.3 min, 31 poz./s
+iteracja 440: partie 14, rozstrzygnięte 12, pozycje 1617, błąd 2.877, 1.3 min, 21 poz./s
+iteracja 441: partie 10, rozstrzygnięte 9, pozycje 1171, błąd 2.872, 1.3 min, 15 poz./s
+iteracja 442: partie 12, rozstrzygnięte 8, pozycje 2150, błąd 2.873, 1.3 min, 28 poz./s
+iteracja 443: partie 9, rozstrzygnięte 7, pozycje 1364, błąd 2.874, 1.3 min, 18 poz./s
+iteracja 444: partie 13, rozstrzygnięte 9, pozycje 1960, błąd 2.865, 1.3 min, 26 poz./s
+iteracja 445: partie 11, rozstrzygnięte 10, pozycje 1549, błąd 2.876, 1.3 min, 20 poz./s
+iteracja 446: partie 14, rozstrzygnięte 12, pozycje 1888, błąd 2.884, 1.3 min, 25 poz./s
+iteracja 447: partie 6, rozstrzygnięte 4, pozycje 1153, błąd 2.874, 1.3 min, 15 poz./s
+iteracja 448: partie 14, rozstrzygnięte 8, pozycje 2668, błąd 2.869, 1.3 min, 35 poz./s
+iteracja 449: partie 11, rozstrzygnięte 10, pozycje 1422, błąd 2.866, 1.3 min, 19 poz./s
+iteracja 450: partie 12, rozstrzygnięte 11, pozycje 1891, błąd 2.856, 1.3 min, 25 poz./s
+iteracja 451: partie 13, rozstrzygnięte 9, pozycje 1964, błąd 2.864, 1.3 min, 26 poz./s
+iteracja 452: partie 11, rozstrzygnięte 8, pozycje 1587, błąd 2.863, 1.3 min, 21 poz./s
+iteracja 453: partie 5, rozstrzygnięte 3, pozycje 1003, błąd 2.860, 1.3 min, 13 poz./s
+iteracja 454: partie 20, rozstrzygnięte 18, pozycje 2890, błąd 2.869, 1.3 min, 38 poz./s
+iteracja 455: partie 9, rozstrzygnięte 7, pozycje 1159, błąd 2.872, 1.3 min, 15 poz./s
+iteracja 456: partie 18, rozstrzygnięte 13, pozycje 2457, błąd 2.872, 1.3 min, 32 poz./s
+iteracja 457: partie 8, rozstrzygnięte 7, pozycje 1020, błąd 2.875, 1.3 min, 13 poz./s
+iteracja 458: partie 12, rozstrzygnięte 10, pozycje 1904, błąd 2.879, 1.3 min, 25 poz./s
+iteracja 459: partie 9, rozstrzygnięte 5, pozycje 1870, błąd 2.875, 1.3 min, 25 poz./s
+iteracja 460: partie 9, rozstrzygnięte 7, pozycje 1570, błąd 2.873, 1.3 min, 20 poz./s
+iteracja 461: partie 16, rozstrzygnięte 12, pozycje 2271, błąd 2.876, 1.3 min, 30 poz./s
+iteracja 462: partie 10, rozstrzygnięte 9, pozycje 1080, błąd 2.867, 1.3 min, 14 poz./s
+iteracja 463: partie 10, rozstrzygnięte 9, pozycje 1332, błąd 2.877, 1.3 min, 18 poz./s
+iteracja 464: partie 15, rozstrzygnięte 11, pozycje 2502, błąd 2.872, 1.3 min, 33 poz./s
+iteracja 465: partie 16, rozstrzygnięte 14, pozycje 1807, błąd 2.881, 1.3 min, 23 poz./s
+iteracja 466: partie 14, rozstrzygnięte 12, pozycje 1682, błąd 2.882, 1.3 min, 22 poz./s
+iteracja 467: partie 11, rozstrzygnięte 8, pozycje 1386, błąd 2.887, 1.3 min, 18 poz./s
+iteracja 468: partie 12, rozstrzygnięte 9, pozycje 2326, błąd 2.889, 1.3 min, 30 poz./s
+iteracja 469: partie 10, rozstrzygnięte 8, pozycje 1413, błąd 2.895, 1.3 min, 19 poz./s
+iteracja 470: partie 13, rozstrzygnięte 11, pozycje 1880, błąd 2.893, 1.3 min, 25 poz./s
+iteracja 471: partie 9, rozstrzygnięte 7, pozycje 1438, błąd 2.886, 1.3 min, 19 poz./s
+iteracja 472: partie 12, rozstrzygnięte 7, pozycje 2009, błąd 2.890, 1.3 min, 26 poz./s
+iteracja 473: partie 14, rozstrzygnięte 8, pozycje 2075, błąd 2.884, 1.3 min, 27 poz./s
+iteracja 474: partie 10, rozstrzygnięte 7, pozycje 1670, błąd 2.880, 1.3 min, 22 poz./s
+iteracja 475: partie 10, rozstrzygnięte 8, pozycje 1594, błąd 2.883, 1.3 min, 21 poz./s
+iteracja 476: partie 14, rozstrzygnięte 13, pozycje 2015, błąd 2.889, 1.3 min, 26 poz./s
+iteracja 477: partie 12, rozstrzygnięte 6, pozycje 1602, błąd 2.879, 1.3 min, 21 poz./s
+iteracja 478: partie 15, rozstrzygnięte 13, pozycje 2119, błąd 2.887, 1.3 min, 27 poz./s
+iteracja 479: partie 7, rozstrzygnięte 5, pozycje 1218, błąd 2.890, 1.3 min, 16 poz./s
+iteracja 480: partie 9, rozstrzygnięte 8, pozycje 1382, błąd 2.886, 1.2 min, 19 poz./s
+iteracja 481: partie 13, rozstrzygnięte 9, pozycje 2420, błąd 2.887, 1.3 min, 32 poz./s
+iteracja 482: partie 13, rozstrzygnięte 13, pozycje 1713, błąd 2.892, 1.2 min, 23 poz./s
+iteracja 483: partie 8, rozstrzygnięte 5, pozycje 1563, błąd 2.892, 1.3 min, 21 poz./s
+iteracja 484: partie 10, rozstrzygnięte 6, pozycje 1838, błąd 2.890, 1.3 min, 24 poz./s
+iteracja 485: partie 10, rozstrzygnięte 7, pozycje 1334, błąd 2.894, 1.3 min, 18 poz./s
+iteracja 486: partie 15, rozstrzygnięte 13, pozycje 1883, błąd 2.897, 1.3 min, 25 poz./s
+iteracja 487: partie 12, rozstrzygnięte 9, pozycje 1940, błąd 2.893, 1.3 min, 26 poz./s
+iteracja 488: partie 9, rozstrzygnięte 7, pozycje 1536, błąd 2.888, 1.3 min, 20 poz./s
+iteracja 489: partie 14, rozstrzygnięte 9, pozycje 2450, błąd 2.892, 1.3 min, 32 poz./s
+iteracja 490: partie 13, rozstrzygnięte 13, pozycje 1574, błąd 2.900, 1.3 min, 21 poz./s
+iteracja 491: partie 10, rozstrzygnięte 7, pozycje 1598, błąd 2.897, 1.3 min, 21 poz./s
+iteracja 492: partie 12, rozstrzygnięte 11, pozycje 1837, błąd 2.896, 1.3 min, 24 poz./s
+iteracja 493: partie 10, rozstrzygnięte 7, pozycje 1578, błąd 2.896, 1.3 min, 20 poz./s
+iteracja 494: partie 16, rozstrzygnięte 11, pozycje 2180, błąd 2.902, 1.3 min, 29 poz./s
+iteracja 495: partie 12, rozstrzygnięte 10, pozycje 1387, błąd 2.896, 1.3 min, 18 poz./s
+iteracja 496: partie 7, rozstrzygnięte 5, pozycje 1225, błąd 2.897, 1.3 min, 16 poz./s
+iteracja 497: partie 15, rozstrzygnięte 12, pozycje 2649, błąd 2.896, 1.3 min, 34 poz./s
+iteracja 498: partie 8, rozstrzygnięte 8, pozycje 1110, błąd 2.899, 1.3 min, 15 poz./s
+iteracja 499: partie 13, rozstrzygnięte 7, pozycje 1940, błąd 2.895, 1.4 min, 22 poz./s
+iteracja 500: partie 14, rozstrzygnięte 12, pozycje 2469, błąd 2.901, 1.2 min, 34 poz./s
+iteracja 501: partie 14, rozstrzygnięte 13, pozycje 1272, błąd 2.910, 1.3 min, 17 poz./s
+iteracja 502: partie 12, rozstrzygnięte 10, pozycje 1817, błąd 2.894, 1.3 min, 24 poz./s
+iteracja 503: partie 10, rozstrzygnięte 8, pozycje 1270, błąd 2.901, 1.3 min, 17 poz./s
+iteracja 504: partie 14, rozstrzygnięte 14, pozycje 2065, błąd 2.911, 1.3 min, 27 poz./s
+iteracja 505: partie 8, rozstrzygnięte 7, pozycje 1591, błąd 2.913, 1.3 min, 21 poz./s
+iteracja 506: partie 11, rozstrzygnięte 8, pozycje 2257, błąd 2.905, 1.3 min, 30 poz./s
+iteracja 507: partie 9, rozstrzygnięte 6, pozycje 1031, błąd 2.914, 1.3 min, 13 poz./s
+iteracja 508: partie 8, rozstrzygnięte 3, pozycje 1978, błąd 2.908, 1.3 min, 26 poz./s
+iteracja 509: partie 10, rozstrzygnięte 6, pozycje 1650, błąd 2.920, 1.3 min, 22 poz./s
+iteracja 510: partie 11, rozstrzygnięte 9, pozycje 1794, błąd 2.920, 1.3 min, 23 poz./s
+iteracja 511: partie 10, rozstrzygnięte 9, pozycje 1843, błąd 2.920, 1.3 min, 24 poz./s
+iteracja 512: partie 10, rozstrzygnięte 8, pozycje 1708, błąd 2.914, 1.3 min, 22 poz./s
+iteracja 513: partie 8, rozstrzygnięte 6, pozycje 1324, błąd 2.911, 1.3 min, 17 poz./s
+iteracja 514: partie 15, rozstrzygnięte 10, pozycje 2478, błąd 2.913, 1.3 min, 32 poz./s
+iteracja 515: partie 11, rozstrzygnięte 11, pozycje 1707, błąd 2.906, 1.3 min, 22 poz./s
+iteracja 516: partie 8, rozstrzygnięte 6, pozycje 1600, błąd 2.914, 1.3 min, 21 poz./s
+iteracja 517: partie 10, rozstrzygnięte 6, pozycje 2389, błąd 2.910, 1.3 min, 32 poz./s
+iteracja 518: partie 8, rozstrzygnięte 8, pozycje 1168, błąd 2.907, 1.3 min, 15 poz./s
+iteracja 519: partie 7, rozstrzygnięte 4, pozycje 1102, błąd 2.915, 1.3 min, 14 poz./s
+iteracja 520: partie 14, rozstrzygnięte 12, pozycje 2377, błąd 2.903, 1.3 min, 31 poz./s
+iteracja 521: partie 12, rozstrzygnięte 11, pozycje 1292, błąd 2.909, 1.3 min, 17 poz./s
+iteracja 522: partie 17, rozstrzygnięte 12, pozycje 2319, błąd 2.906, 1.3 min, 30 poz./s
+iteracja 523: partie 12, rozstrzygnięte 11, pozycje 1428, błąd 2.908, 1.3 min, 19 poz./s
+iteracja 524: partie 11, rozstrzygnięte 9, pozycje 1925, błąd 2.899, 1.3 min, 25 poz./s
+iteracja 525: partie 10, rozstrzygnięte 9, pozycje 1571, błąd 2.911, 1.2 min, 21 poz./s
+iteracja 526: partie 9, rozstrzygnięte 9, pozycje 1635, błąd 2.912, 1.3 min, 21 poz./s
+iteracja 527: partie 13, rozstrzygnięte 9, pozycje 2372, błąd 2.899, 1.3 min, 31 poz./s
+iteracja 528: partie 9, rozstrzygnięte 8, pozycje 1146, błąd 2.909, 1.3 min, 15 poz./s
+iteracja 529: partie 11, rozstrzygnięte 7, pozycje 2167, błąd 2.912, 1.3 min, 29 poz./s
+iteracja 530: partie 10, rozstrzygnięte 10, pozycje 1207, błąd 2.911, 1.3 min, 16 poz./s
+iteracja 531: partie 9, rozstrzygnięte 6, pozycje 1764, błąd 2.915, 1.3 min, 23 poz./s
+iteracja 532: partie 12, rozstrzygnięte 11, pozycje 1782, błąd 2.919, 1.3 min, 23 poz./s
+iteracja 533: partie 9, rozstrzygnięte 5, pozycje 1781, błąd 2.909, 1.3 min, 23 poz./s
+iteracja 534: partie 6, rozstrzygnięte 3, pozycje 1237, błąd 2.916, 1.3 min, 16 poz./s
+iteracja 535: partie 13, rozstrzygnięte 8, pozycje 2595, błąd 2.910, 1.3 min, 34 poz./s
+iteracja 536: partie 8, rozstrzygnięte 7, pozycje 1073, błąd 2.904, 1.3 min, 14 poz./s
+iteracja 537: partie 10, rozstrzygnięte 6, pozycje 1943, błąd 2.896, 1.3 min, 25 poz./s
+iteracja 538: partie 11, rozstrzygnięte 7, pozycje 1600, błąd 2.899, 1.3 min, 21 poz./s
+iteracja 539: partie 10, rozstrzygnięte 8, pozycje 1638, błąd 2.901, 1.3 min, 21 poz./s
+iteracja 540: partie 7, rozstrzygnięte 3, pozycje 1511, błąd 2.894, 1.3 min, 20 poz./s
+iteracja 541: partie 10, rozstrzygnięte 7, pozycje 1981, błąd 2.890, 1.3 min, 26 poz./s
+iteracja 542: partie 10, rozstrzygnięte 7, pozycje 2026, błąd 2.901, 1.3 min, 26 poz./s
+iteracja 543: partie 12, rozstrzygnięte 9, pozycje 1993, błąd 2.900, 1.3 min, 26 poz./s
+iteracja 544: partie 10, rozstrzygnięte 7, pozycje 1354, błąd 2.898, 1.3 min, 18 poz./s
+iteracja 545: partie 8, rozstrzygnięte 5, pozycje 1377, błąd 2.886, 1.3 min, 18 poz./s
+iteracja 546: partie 14, rozstrzygnięte 8, pozycje 2383, błąd 2.899, 1.3 min, 31 poz./s
+iteracja 547: partie 9, rozstrzygnięte 7, pozycje 1183, błąd 2.899, 1.2 min, 16 poz./s
+iteracja 548: partie 12, rozstrzygnięte 10, pozycje 1944, błąd 2.894, 1.3 min, 26 poz./s
+iteracja 549: partie 11, rozstrzygnięte 10, pozycje 1727, błąd 2.901, 1.2 min, 23 poz./s
+iteracja 550: partie 8, rozstrzygnięte 8, pozycje 1188, błąd 2.894, 1.2 min, 16 poz./s
+iteracja 551: partie 10, rozstrzygnięte 5, pozycje 1688, błąd 2.903, 1.2 min, 23 poz./s
+iteracja 552: partie 11, rozstrzygnięte 8, pozycje 1676, błąd 2.900, 1.2 min, 23 poz./s
+iteracja 553: partie 11, rozstrzygnięte 6, pozycje 1767, błąd 2.887, 1.2 min, 24 poz./s
+iteracja 554: partie 10, rozstrzygnięte 6, pozycje 1913, błąd 2.893, 1.2 min, 26 poz./s
+iteracja 555: partie 8, rozstrzygnięte 4, pozycje 1449, błąd 2.885, 1.2 min, 19 poz./s
+iteracja 556: partie 10, rozstrzygnięte 8, pozycje 2206, błąd 2.893, 1.2 min, 30 poz./s
+iteracja 557: partie 12, rozstrzygnięte 9, pozycje 1893, błąd 2.891, 1.2 min, 25 poz./s
+iteracja 558: partie 10, rozstrzygnięte 8, pozycje 1408, błąd 2.889, 1.3 min, 19 poz./s
+iteracja 559: partie 11, rozstrzygnięte 8, pozycje 1782, błąd 2.890, 1.2 min, 24 poz./s
+iteracja 560: partie 9, rozstrzygnięte 6, pozycje 1014, błąd 2.888, 1.3 min, 13 poz./s
+iteracja 561: partie 15, rozstrzygnięte 9, pozycje 2535, błąd 2.885, 1.3 min, 33 poz./s
+iteracja 562: partie 11, rozstrzygnięte 10, pozycje 1342, błąd 2.883, 1.3 min, 18 poz./s
+iteracja 563: partie 10, rozstrzygnięte 6, pozycje 1696, błąd 2.881, 1.3 min, 22 poz./s
+iteracja 564: partie 9, rozstrzygnięte 8, pozycje 1460, błąd 2.885, 1.3 min, 19 poz./s
+iteracja 565: partie 13, rozstrzygnięte 9, pozycje 2014, błąd 2.887, 1.3 min, 26 poz./s
+iteracja 566: partie 8, rozstrzygnięte 8, pozycje 1260, błąd 2.896, 1.3 min, 16 poz./s
+iteracja 567: partie 10, rozstrzygnięte 9, pozycje 2173, błąd 2.889, 1.3 min, 28 poz./s
+iteracja 568: partie 12, rozstrzygnięte 8, pozycje 1661, błąd 2.888, 1.3 min, 22 poz./s
+iteracja 569: partie 9, rozstrzygnięte 8, pozycje 1417, błąd 2.896, 1.3 min, 19 poz./s
+iteracja 570: partie 9, rozstrzygnięte 6, pozycje 1838, błąd 2.887, 1.3 min, 24 poz./s
+iteracja 571: partie 8, rozstrzygnięte 7, pozycje 1281, błąd 2.889, 1.3 min, 17 poz./s
+iteracja 572: partie 11, rozstrzygnięte 5, pozycje 2305, błąd 2.891, 1.3 min, 30 poz./s
+iteracja 573: partie 6, rozstrzygnięte 5, pozycje 1228, błąd 2.888, 1.3 min, 16 poz./s
+iteracja 574: partie 13, rozstrzygnięte 10, pozycje 2414, błąd 2.883, 1.3 min, 31 poz./s
+iteracja 575: partie 5, rozstrzygnięte 2, pozycje 1061, błąd 2.883, 1.2 min, 14 poz./s
+iteracja 576: partie 10, rozstrzygnięte 6, pozycje 2018, błąd 2.885, 1.3 min, 26 poz./s
+iteracja 577: partie 12, rozstrzygnięte 10, pozycje 1989, błąd 2.886, 1.3 min, 26 poz./s
+iteracja 578: partie 7, rozstrzygnięte 3, pozycje 1212, błąd 2.883, 1.3 min, 16 poz./s
+iteracja 579: partie 10, rozstrzygnięte 4, pozycje 2232, błąd 2.875, 1.3 min, 30 poz./s
