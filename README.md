@@ -1,8 +1,8 @@
 # Self-learning Chess Engine
 
-Silnik szachowy w Pythonie (python-chess + PyTorch), który uczy się w stylu AlphaZero: sieć neuronowa i przeszukiwanie MCTS.
+A chess engine in Python (python-chess + PyTorch) that learns in the AlphaZero style: a neural network plus MCTS search.
 
-- `szachy-ai/`: pierwszy silnik. Kod, zapis przebiegu nauki, rozegrane partie (`run/partie.pgn`) i zapisane modele. `run/` to gra z samym sobą oraz nauka na partiach z Lichess, `run_sf/` to nauka z ocenami Stockfisha. Uruchamianie opisuje `szachy-ai/README.md`.
-- `badanie-samouczenia/`: nowszy silnik i skrypty do badania, ile symulacji na ruch daje najszybszą naukę przy czystej grze z samym sobą. Start: `START_BADANIE.bat`.
+- `chess-ai/`: the first engine. Code, training logs, the games it played (`run/games.pgn`) and saved models. `run/` is self-play plus learning from Lichess games, `run_sf/` is learning from Stockfish evaluations. See `chess-ai/README.md` for how to run it.
+- `self-play-study/`: a newer engine and the scripts for studying how many simulations per move give the fastest learning in pure self-play. Start: `START_STUDY.bat`.
 
-W repozytorium nie ma środowiska `.venv` (tworzą je pliki `START`), buforów pozycji treningowych (`buffer*.pkl`, do 269 MB) ani programu Stockfish (pobiera go `teach.py`).
+The repository does not contain the `.venv` environment (the `START` files create it), the buffers of training positions (`buffer*.pkl`, up to 269 MB) or the Stockfish program (`teach.py` downloads it).

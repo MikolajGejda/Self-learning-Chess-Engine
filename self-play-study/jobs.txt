@@ -1,0 +1,35 @@
+# Main series, level 0 (start from a random network). CPU time: 1 hour per run.
+# Two 6-hour reference runs will provide stronger starting levels for the next stage.
+reference_s50 --sims 50 --seed 301 --cpu-seconds 21600 --checkpoints 12
+reference_s200 --sims 200 --seed 301 --cpu-seconds 21600 --checkpoints 12
+# Blocks of repeats, with the order of variants randomized within each block.
+L0_s200_r1 --sims 200 --seed 201 --cpu-seconds 3600 --checkpoints 4
+L0_s25_r1 --sims 25 --seed 201 --cpu-seconds 3600 --checkpoints 4
+L0_s100_r1 --sims 100 --seed 201 --cpu-seconds 3600 --checkpoints 4
+L0_s400_r1 --sims 400 --seed 201 --cpu-seconds 3600 --checkpoints 4
+L0_s50_r1 --sims 50 --seed 201 --cpu-seconds 3600 --checkpoints 4
+L0_s10_r1 --sims 10 --seed 201 --cpu-seconds 3600 --checkpoints 4
+L0_s10_r2 --sims 10 --seed 202 --cpu-seconds 3600 --checkpoints 4
+L0_s25_r2 --sims 25 --seed 202 --cpu-seconds 3600 --checkpoints 4
+L0_s50_r2 --sims 50 --seed 202 --cpu-seconds 3600 --checkpoints 4
+L0_s100_r2 --sims 100 --seed 202 --cpu-seconds 3600 --checkpoints 4
+L0_s400_r2 --sims 400 --seed 202 --cpu-seconds 3600 --checkpoints 4
+L0_s200_r2 --sims 200 --seed 202 --cpu-seconds 3600 --checkpoints 4
+L0_s50_r3 --sims 50 --seed 203 --cpu-seconds 3600 --checkpoints 4
+L0_s400_r3 --sims 400 --seed 203 --cpu-seconds 3600 --checkpoints 4
+L0_s100_r3 --sims 100 --seed 203 --cpu-seconds 3600 --checkpoints 4
+L0_s200_r3 --sims 200 --seed 203 --cpu-seconds 3600 --checkpoints 4
+L0_s10_r3 --sims 10 --seed 203 --cpu-seconds 3600 --checkpoints 4
+L0_s25_r3 --sims 25 --seed 203 --cpu-seconds 3600 --checkpoints 4
+L0_s200_r4 --sims 200 --seed 204 --cpu-seconds 3600 --checkpoints 4
+L0_s25_r4 --sims 25 --seed 204 --cpu-seconds 3600 --checkpoints 4
+L0_s50_r4 --sims 50 --seed 204 --cpu-seconds 3600 --checkpoints 4
+L0_s400_r4 --sims 400 --seed 204 --cpu-seconds 3600 --checkpoints 4
+L0_s100_r4 --sims 100 --seed 204 --cpu-seconds 3600 --checkpoints 4
+L0_s10_r4 --sims 10 --seed 204 --cpu-seconds 3600 --checkpoints 4
+L0_s10_r5 --sims 10 --seed 205 --cpu-seconds 3600 --checkpoints 4
+L0_s200_r5 --sims 200 --seed 205 --cpu-seconds 3600 --checkpoints 4
+L0_s100_r5 --sims 100 --seed 205 --cpu-seconds 3600 --checkpoints 4
+L0_s25_r5 --sims 25 --seed 205 --cpu-seconds 3600 --checkpoints 4
+L0_s50_r5 --sims 50 --seed 205 --cpu-seconds 3600 --checkpoints 4
+L0_s400_r5 --sims 400 --seed 205 --cpu-seconds 3600 --checkpoints 4
