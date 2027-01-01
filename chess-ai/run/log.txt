@@ -1,0 +1,578 @@
+iteration 1: games 14, decisive 14, positions 1102, loss 3.918, 2.3 min
+iteration 2: games 5, decisive 2, positions 1111, loss 3.164, 1.9 min
+iteration 3: games 4, decisive 3, positions 1029, loss 2.948, 0.8 min
+iteration 4: games 5, decisive 3, positions 1015, loss 2.797, 1.2 min
+iteration 5: games 5, decisive 5, positions 1034, loss 2.692, 1.7 min
+iteration 6: games 6, decisive 3, positions 1026, loss 2.552, 1.3 min
+iteration 7: games 5, decisive 2, positions 1215, loss 2.459, 1.1 min
+iteration 8: games 7, decisive 4, positions 1224, loss 2.436, 1.2 min
+iteration 9: games 7, decisive 6, positions 1047, loss 2.401, 1.0 min
+iteration 10: games 5, decisive 1, positions 1021, loss 2.341, 1.9 min
+iteration 11: games 6, decisive 3, positions 1123, loss 2.360, 1.6 min
+iteration 12: games 5, decisive 0, positions 1202, loss 2.284, 1.0 min
+iteration 13: games 6, decisive 3, positions 1112, loss 2.320, 1.6 min
+iteration 14: games 7, decisive 4, positions 1229, loss 2.287, 1.5 min
+iteration 15: games 6, decisive 2, positions 1054, loss 2.275, 1.3 min
+iteration 16: games 6, decisive 3, positions 1000, loss 2.277, 1.6 min
+iteration 17: games 5, decisive 1, positions 1010, loss 2.271, 1.4 min
+iteration 18: games 6, decisive 2, positions 1037, loss 2.275, 1.4 min
+iteration 19: games 10, decisive 6, positions 1062, loss 2.280, 2.1 min
+iteration 20: games 6, decisive 4, positions 1092, loss 2.327, 1.1 min
+iteration 21: games 5, decisive 4, positions 1414, loss 2.317, 1.0 min
+iteration 22: games 6, decisive 2, positions 1025, loss 2.289, 1.1 min
+iteration 23: games 9, decisive 6, positions 1129, loss 2.307, 1.7 min
+iteration 24: games 7, decisive 6, positions 1155, loss 2.345, 1.0 min
+iteration 25: games 8, decisive 6, positions 1083, loss 2.325, 1.3 min
+iteration 26: games 6, decisive 3, positions 1084, loss 2.308, 1.3 min
+iteration 27: games 6, decisive 4, positions 1285, loss 2.308, 0.8 min
+iteration 28: games 6, decisive 3, positions 1094, loss 2.318, 0.7 min
+iteration 29: games 6, decisive 4, positions 1244, loss 2.317, 1.4 min
+iteration 30: games 7, decisive 3, positions 1232, loss 2.320, 1.0 min
+iteration 31: games 5, decisive 0, positions 1114, loss 2.298, 0.7 min
+iteration 32: games 7, decisive 5, positions 1132, loss 2.304, 1.0 min
+iteration 33: games 6, decisive 5, positions 1020, loss 2.320, 1.4 min
+iteration 34: games 5, decisive 3, positions 1110, loss 2.309, 0.7 min
+iteration 35: games 5, decisive 1, positions 1012, loss 2.298, 0.6 min
+iteration 36: games 6, decisive 5, positions 1016, loss 2.310, 1.6 min
+iteration 37: games 6, decisive 2, positions 1175, loss 2.314, 1.3 min
+iteration 38: games 6, decisive 2, positions 1135, loss 2.304, 1.0 min
+iteration 39: games 5, decisive 2, positions 1134, loss 2.310, 1.2 min
+iteration 40: games 6, decisive 2, positions 1130, loss 2.306, 1.5 min
+iteration 41: games 6, decisive 2, positions 1193, loss 2.293, 1.2 min
+iteration 42: games 6, decisive 4, positions 1262, loss 2.335, 1.2 min
+iteration 43: games 5, decisive 2, positions 1202, loss 2.329, 1.8 min
+iteration 44: games 5, decisive 2, positions 1052, loss 2.326, 0.9 min
+iteration 45: games 5, decisive 2, positions 1090, loss 2.313, 1.0 min
+iteration 46: games 8, decisive 4, positions 1156, loss 2.323, 1.8 min
+iteration 47: games 6, decisive 2, positions 1058, loss 2.319, 1.7 min
+iteration 48: games 9, decisive 5, positions 1145, loss 2.326, 2.0 min
+iteration 49: games 4, decisive 0, positions 1014, loss 2.308, 0.9 min
+iteration 50: games 7, decisive 5, positions 1782, loss 2.342, 0.7 min
+iteration 51: games 8, decisive 5, positions 1138, loss 2.358, 1.6 min
+iteration 52: games 4, decisive 0, positions 1017, loss 2.341, 1.1 min
+iteration 53: games 4, decisive 2, positions 1200, loss 2.343, 0.6 min
+iteration 54: games 6, decisive 2, positions 1245, loss 2.338, 1.0 min
+iteration 55: games 8, decisive 5, positions 1234, loss 2.335, 1.4 min
+iteration 56: games 6, decisive 5, positions 1041, loss 2.349, 1.3 min
+iteration 57: games 4, decisive 1, positions 1069, loss 2.340, 0.8 min
+iteration 58: games 5, decisive 4, positions 1139, loss 2.345, 0.8 min
+iteration 59: games 5, decisive 3, positions 1016, loss 2.351, 0.9 min
+iteration 60: games 7, decisive 3, positions 1113, loss 2.345, 1.1 min
+iteration 61: games 7, decisive 4, positions 1149, loss 2.342, 1.4 min
+iteration 62: games 6, decisive 1, positions 1206, loss 2.336, 1.4 min
+iteration 63: games 5, decisive 4, positions 1247, loss 2.348, 1.4 min
+iteration 64: games 6, decisive 1, positions 1125, loss 2.355, 1.6 min
+iteration 65: games 6, decisive 1, positions 1069, loss 2.352, 2.0 min
+iteration 66: games 6, decisive 3, positions 1154, loss 2.355, 1.3 min
+iteration 67: games 5, decisive 2, positions 1140, loss 2.349, 1.2 min
+iteration 68: games 7, decisive 5, positions 1164, loss 2.348, 2.0 min
+iteration 69: games 5, decisive 1, positions 1011, loss 2.359, 1.2 min
+iteration 70: games 11, decisive 7, positions 1054, loss 2.748, 1.5 min, 11 pos/s
+iteration 71: games 36, decisive 30, positions 3630, loss 2.982, 1.4 min, 43 pos/s
+iteration 72: games 36, decisive 29, positions 3327, loss 3.010, 1.5 min, 37 pos/s
+iteration 73: games 36, decisive 27, positions 3430, loss 3.008, 1.6 min, 36 pos/s
+iteration 74: games 30, decisive 21, positions 3558, loss 2.984, 1.6 min, 38 pos/s
+iteration 75: games 36, decisive 27, positions 3478, loss 3.002, 1.5 min, 37 pos/s
+iteration 76: games 33, decisive 28, positions 3495, loss 3.032, 1.6 min, 37 pos/s
+iteration 77: games 37, decisive 32, positions 3773, loss 3.067, 1.6 min, 41 pos/s
+iteration 78: games 42, decisive 33, positions 3364, loss 3.085, 1.6 min, 36 pos/s
+iteration 79: games 42, decisive 33, positions 3664, loss 3.092, 1.6 min, 39 pos/s
+iteration 80: games 30, decisive 23, positions 2986, loss 3.088, 1.6 min, 32 pos/s
+iteration 81: games 32, decisive 19, positions 3934, loss 3.076, 1.5 min, 43 pos/s
+iteration 82: games 35, decisive 29, positions 3498, loss 3.082, 1.6 min, 37 pos/s
+iteration 83: games 32, decisive 23, positions 3282, loss 3.078, 1.5 min, 36 pos/s
+iteration 84: games 36, decisive 29, positions 3607, loss 3.098, 1.6 min, 38 pos/s
+iteration 85: games 32, decisive 25, positions 3566, loss 3.097, 1.5 min, 38 pos/s
+iteration 86: games 35, decisive 31, positions 3504, loss 3.119, 1.5 min, 39 pos/s
+iteration 87: games 31, decisive 23, positions 3242, loss 3.113, 1.6 min, 35 pos/s
+iteration 88: games 34, decisive 31, positions 3765, loss 3.131, 1.5 min, 41 pos/s
+iteration 89: games 36, decisive 32, positions 3104, loss 3.140, 1.5 min, 33 pos/s
+iteration 90: games 36, decisive 26, positions 3982, loss 3.139, 1.6 min, 43 pos/s
+iteration 91: games 34, decisive 24, positions 3590, loss 3.134, 1.5 min, 40 pos/s
+iteration 92: games 34, decisive 28, positions 3184, loss 3.148, 1.5 min, 34 pos/s
+iteration 93: games 36, decisive 26, positions 3612, loss 3.145, 1.5 min, 40 pos/s
+iteration 94: games 35, decisive 27, positions 3733, loss 3.141, 1.5 min, 40 pos/s
+iteration 95: games 34, decisive 26, positions 3356, loss 3.153, 1.5 min, 36 pos/s
+iteration 96: games 38, decisive 28, positions 4052, loss 3.154, 1.6 min, 43 pos/s
+iteration 97: games 31, decisive 29, positions 3598, loss 3.159, 1.5 min, 40 pos/s
+iteration 98: games 30, decisive 25, positions 2961, loss 3.165, 1.5 min, 33 pos/s
+iteration 99: games 31, decisive 22, positions 3923, loss 3.165, 1.5 min, 42 pos/s
+iteration 100: games 11, decisive 8, positions 1104, loss 3.172, 1.7 min, 11 pos/s
+iteration 101: games 37, decisive 25, positions 4121, loss 3.169, 1.2 min, 60 pos/s
+iteration 102: games 31, decisive 22, positions 3612, loss 3.173, 1.1 min, 53 pos/s
+iteration 103: games 25, decisive 23, positions 2495, loss 3.182, 1.5 min, 28 pos/s
+iteration 104: games 40, decisive 31, positions 4541, loss 3.184, 1.7 min, 45 pos/s
+iteration 105: games 29, decisive 22, positions 3164, loss 3.187, 1.7 min, 32 pos/s
+iteration 106: games 35, decisive 28, positions 3903, loss 3.188, 1.6 min, 40 pos/s
+iteration 107: games 33, decisive 25, positions 3803, loss 3.188, 1.6 min, 39 pos/s
+iteration 108: games 41, decisive 33, positions 3779, loss 3.194, 1.6 min, 38 pos/s
+iteration 109: games 34, decisive 29, positions 3284, loss 3.205, 1.6 min, 33 pos/s
+iteration 110: games 34, decisive 26, positions 3781, loss 3.209, 1.7 min, 37 pos/s
+iteration 111: games 34, decisive 28, positions 3547, loss 3.219, 1.7 min, 35 pos/s
+iteration 112: games 34, decisive 28, positions 3532, loss 3.221, 1.7 min, 35 pos/s
+iteration 113: games 32, decisive 23, positions 3752, loss 3.205, 1.7 min, 38 pos/s
+iteration 114: games 33, decisive 24, positions 3602, loss 3.207, 1.7 min, 36 pos/s
+iteration 115: games 36, decisive 29, positions 3537, loss 3.216, 1.7 min, 36 pos/s
+iteration 116: games 32, decisive 24, positions 2998, loss 3.206, 1.7 min, 30 pos/s
+iteration 117: games 43, decisive 35, positions 4399, loss 3.204, 1.6 min, 44 pos/s
+iteration 118: games 30, decisive 26, positions 3241, loss 3.216, 1.6 min, 33 pos/s
+iteration 119: games 30, decisive 22, positions 3681, loss 3.231, 1.7 min, 37 pos/s
+iteration 120: games 34, decisive 24, positions 3902, loss 3.208, 1.6 min, 40 pos/s
+iteration 121: games 30, decisive 24, positions 3428, loss 3.218, 1.7 min, 34 pos/s
+iteration 122: games 35, decisive 34, positions 3315, loss 3.223, 1.7 min, 33 pos/s
+iteration 123: games 30, decisive 23, positions 3805, loss 3.216, 1.6 min, 39 pos/s
+iteration 124: games 32, decisive 27, positions 3626, loss 3.230, 1.6 min, 37 pos/s
+iteration 125: games 36, decisive 28, positions 3997, loss 3.231, 2.5 min, 26 pos/s
+iteration 126: games 39, decisive 36, positions 3969, loss 3.233, 2.0 min, 32 pos/s
+iteration 127: games 30, decisive 27, positions 2998, loss 3.244, 2.2 min, 23 pos/s
+iteration 128: games 35, decisive 25, positions 3922, loss 3.243, 2.1 min, 31 pos/s
+iteration 129: games 32, decisive 25, positions 3310, loss 3.257, 1.8 min, 30 pos/s
+iteration 130: games 31, decisive 21, positions 3952, loss 3.258, 1.8 min, 37 pos/s
+iteration 131: games 32, decisive 24, positions 3587, loss 3.250, 1.7 min, 35 pos/s
+iteration 132: games 32, decisive 27, positions 3540, loss 3.258, 1.7 min, 35 pos/s
+iteration 133: games 38, decisive 32, positions 3725, loss 3.271, 1.8 min, 35 pos/s
+iteration 134: games 35, decisive 27, positions 3525, loss 3.258, 2.0 min, 30 pos/s
+iteration 135: games 26, decisive 20, positions 3236, loss 3.266, 1.7 min, 31 pos/s
+iteration 136: games 35, decisive 29, positions 3859, loss 3.259, 1.6 min, 39 pos/s
+iteration 137: games 30, decisive 24, positions 3140, loss 3.260, 1.7 min, 30 pos/s
+iteration 138: games 38, decisive 32, positions 4020, loss 3.267, 2.3 min, 30 pos/s
+iteration 139: games 39, decisive 34, positions 3866, loss 3.277, 2.1 min, 31 pos/s
+iteration 140: games 13, decisive 13, positions 1052, loss 3.266, 2.1 min, 8 pos/s
+iteration 141: games 22, decisive 19, positions 1934, loss 3.267, 1.2 min, 28 pos/s
+iteration 142: games 20, decisive 18, positions 1879, loss 3.262, 1.2 min, 26 pos/s
+iteration 143: games 14, decisive 14, positions 1317, loss 3.257, 1.3 min, 17 pos/s
+iteration 144: games 21, decisive 19, positions 2067, loss 3.252, 1.4 min, 25 pos/s
+iteration 145: games 15, decisive 14, positions 1690, loss 3.243, 1.4 min, 21 pos/s
+iteration 146: games 14, decisive 10, positions 1371, loss 3.237, 1.5 min, 15 pos/s
+iteration 147: games 16, decisive 13, positions 1760, loss 3.227, 1.5 min, 20 pos/s
+iteration 148: games 19, decisive 16, positions 1851, loss 3.217, 1.4 min, 21 pos/s
+iteration 149: games 19, decisive 16, positions 1507, loss 3.216, 1.4 min, 17 pos/s
+iteration 150: games 18, decisive 13, positions 2262, loss 3.205, 1.5 min, 26 pos/s
+iteration 151: games 16, decisive 15, positions 1701, loss 3.196, 1.3 min, 21 pos/s
+iteration 152: games 13, decisive 12, positions 1549, loss 3.186, 1.3 min, 20 pos/s
+iteration 153: games 19, decisive 15, positions 2257, loss 3.178, 1.3 min, 29 pos/s
+iteration 154: games 21, decisive 17, positions 2079, loss 3.180, 1.3 min, 28 pos/s
+iteration 155: games 15, decisive 15, positions 1156, loss 3.172, 1.3 min, 15 pos/s
+iteration 156: games 19, decisive 17, positions 2002, loss 3.174, 1.3 min, 26 pos/s
+iteration 157: games 15, decisive 12, positions 1557, loss 3.162, 1.3 min, 20 pos/s
+iteration 158: games 17, decisive 15, positions 2012, loss 3.155, 1.3 min, 26 pos/s
+iteration 159: games 19, decisive 18, positions 1810, loss 3.148, 1.3 min, 23 pos/s
+iteration 160: games 18, decisive 16, positions 1897, loss 3.139, 1.3 min, 24 pos/s
+iteration 161: games 15, decisive 13, positions 1433, loss 3.134, 1.3 min, 19 pos/s
+iteration 162: games 20, decisive 17, positions 2075, loss 3.129, 1.3 min, 27 pos/s
+iteration 164: games 13, decisive 10, positions 1068, loss 3.126, 2.0 min, 9 pos/s
+iteration 165: games 16, decisive 13, positions 1465, loss 3.123, 1.2 min, 20 pos/s
+iteration 166: games 20, decisive 17, positions 2174, loss 3.106, 1.2 min, 29 pos/s
+iteration 167: games 16, decisive 14, positions 1418, loss 3.104, 1.3 min, 19 pos/s
+iteration 168: games 20, decisive 17, positions 1828, loss 3.096, 1.3 min, 24 pos/s
+iteration 169: games 18, decisive 17, positions 1717, loss 3.088, 1.3 min, 23 pos/s
+iteration 170: games 18, decisive 15, positions 1865, loss 3.082, 1.3 min, 25 pos/s
+iteration 171: games 14, decisive 11, positions 1348, loss 3.077, 1.3 min, 18 pos/s
+iteration 172: games 18, decisive 14, positions 1992, loss 3.061, 1.3 min, 26 pos/s
+iteration 173: games 16, decisive 16, positions 1685, loss 3.058, 1.2 min, 23 pos/s
+iteration 174: games 11, decisive 8, positions 1306, loss 3.057, 1.2 min, 17 pos/s
+iteration 175: games 17, decisive 14, positions 2292, loss 3.045, 1.2 min, 31 pos/s
+iteration 176: games 16, decisive 12, positions 1793, loss 3.039, 1.3 min, 24 pos/s
+iteration 177: games 14, decisive 12, positions 1534, loss 3.031, 1.2 min, 21 pos/s
+iteration 178: games 15, decisive 12, positions 1763, loss 3.030, 1.2 min, 24 pos/s
+iteration 179: games 16, decisive 16, positions 1794, loss 3.031, 1.2 min, 24 pos/s
+iteration 180: games 15, decisive 14, positions 1717, loss 3.022, 1.2 min, 23 pos/s
+iteration 181: games 15, decisive 12, positions 1506, loss 3.016, 1.2 min, 20 pos/s
+iteration 182: games 16, decisive 12, positions 2152, loss 3.001, 1.3 min, 28 pos/s
+iteration 183: games 14, decisive 13, positions 1028, loss 3.003, 1.9 min, 9 pos/s
+iteration 184: games 12, decisive 10, positions 1903, loss 2.994, 1.1 min, 29 pos/s
+iteration 185: games 17, decisive 15, positions 1466, loss 2.987, 1.1 min, 22 pos/s
+iteration 186: games 16, decisive 12, positions 1770, loss 2.978, 1.2 min, 24 pos/s
+iteration 187: games 19, decisive 15, positions 2178, loss 2.979, 1.3 min, 28 pos/s
+iteration 188: games 15, decisive 14, positions 1415, loss 2.963, 1.3 min, 18 pos/s
+iteration 189: games 18, decisive 15, positions 2313, loss 2.956, 1.3 min, 31 pos/s
+iteration 190: games 11, decisive 10, positions 1272, loss 2.952, 1.3 min, 17 pos/s
+iteration 191: games 18, decisive 14, positions 2053, loss 2.939, 1.3 min, 27 pos/s
+iteration 192: games 14, decisive 11, positions 1675, loss 2.935, 1.3 min, 22 pos/s
+iteration 193: games 16, decisive 14, positions 1982, loss 2.927, 1.3 min, 26 pos/s
+iteration 194: games 14, decisive 7, positions 1461, loss 2.923, 1.3 min, 19 pos/s
+iteration 195: games 14, decisive 11, positions 1632, loss 2.916, 1.3 min, 21 pos/s
+iteration 196: games 17, decisive 16, positions 1682, loss 2.910, 1.3 min, 22 pos/s
+iteration 197: games 17, decisive 12, positions 2184, loss 2.897, 1.3 min, 29 pos/s
+iteration 198: games 19, decisive 17, positions 1783, loss 2.896, 1.3 min, 24 pos/s
+iteration 199: games 14, decisive 12, positions 1657, loss 2.889, 1.3 min, 22 pos/s
+iteration 200: games 21, decisive 14, positions 2137, loss 2.887, 1.4 min, 25 pos/s
+iteration 201: games 12, decisive 10, positions 1419, loss 2.891, 1.1 min, 21 pos/s
+iteration 202: games 14, decisive 12, positions 1654, loss 2.883, 1.2 min, 22 pos/s
+iteration 203: games 17, decisive 14, positions 1736, loss 2.881, 1.3 min, 23 pos/s
+iteration 204: games 13, decisive 10, positions 1792, loss 2.884, 1.3 min, 24 pos/s
+iteration 205: games 14, decisive 11, positions 1537, loss 2.889, 1.2 min, 21 pos/s
+iteration 206: games 15, decisive 14, positions 2040, loss 2.885, 1.3 min, 27 pos/s
+iteration 207: games 16, decisive 12, positions 1779, loss 2.888, 1.3 min, 22 pos/s
+iteration 208: games 14, decisive 12, positions 1519, loss 2.890, 1.3 min, 20 pos/s
+iteration 209: games 23, decisive 21, positions 2187, loss 2.892, 1.3 min, 29 pos/s
+iteration 210: games 14, decisive 13, positions 1405, loss 2.889, 1.3 min, 18 pos/s
+iteration 211: games 19, decisive 14, positions 2115, loss 2.892, 1.3 min, 27 pos/s
+iteration 212: games 16, decisive 15, positions 1658, loss 2.900, 1.3 min, 22 pos/s
+iteration 213: games 14, decisive 11, positions 1537, loss 2.895, 1.3 min, 20 pos/s
+iteration 214: games 18, decisive 15, positions 1729, loss 2.900, 1.3 min, 23 pos/s
+iteration 215: games 20, decisive 19, positions 2030, loss 2.901, 1.3 min, 27 pos/s
+iteration 216: games 16, decisive 15, positions 1791, loss 2.902, 1.3 min, 23 pos/s
+iteration 217: games 13, decisive 11, positions 1768, loss 2.896, 1.3 min, 23 pos/s
+iteration 218: games 12, decisive 11, positions 1273, loss 2.899, 1.3 min, 17 pos/s
+iteration 219: games 13, decisive 10, positions 1875, loss 2.897, 1.3 min, 24 pos/s
+iteration 220: games 16, decisive 15, positions 1837, loss 2.898, 1.3 min, 24 pos/s
+iteration 221: games 16, decisive 12, positions 2004, loss 2.889, 1.3 min, 26 pos/s
+iteration 222: games 14, decisive 10, positions 1596, loss 2.898, 1.3 min, 21 pos/s
+iteration 223: games 15, decisive 11, positions 1950, loss 2.895, 1.3 min, 26 pos/s
+iteration 224: games 14, decisive 13, positions 1810, loss 2.900, 1.3 min, 24 pos/s
+iteration 225: games 19, decisive 19, positions 1773, loss 2.901, 1.3 min, 23 pos/s
+iteration 226: games 14, decisive 12, positions 1459, loss 2.901, 1.3 min, 19 pos/s
+iteration 227: games 15, decisive 13, positions 2200, loss 2.901, 1.3 min, 29 pos/s
+iteration 228: games 14, decisive 10, positions 1609, loss 2.904, 1.3 min, 20 pos/s
+iteration 229: games 12, decisive 9, positions 1500, loss 2.901, 1.3 min, 19 pos/s
+iteration 230: games 19, decisive 14, positions 2293, loss 2.897, 1.3 min, 30 pos/s
+iteration 231: games 15, decisive 13, positions 1539, loss 2.897, 1.3 min, 20 pos/s
+iteration 232: games 15, decisive 13, positions 1718, loss 2.899, 1.3 min, 23 pos/s
+iteration 233: games 11, decisive 8, positions 1400, loss 2.898, 1.3 min, 18 pos/s
+iteration 234: games 16, decisive 11, positions 2139, loss 2.897, 1.3 min, 28 pos/s
+iteration 235: games 15, decisive 12, positions 1980, loss 2.895, 1.3 min, 25 pos/s
+iteration 236: games 15, decisive 12, positions 1909, loss 2.894, 1.3 min, 25 pos/s
+iteration 237: games 14, decisive 10, positions 1536, loss 2.898, 1.3 min, 20 pos/s
+iteration 238: games 16, decisive 15, positions 1774, loss 2.892, 1.3 min, 24 pos/s
+iteration 239: games 16, decisive 14, positions 1859, loss 2.893, 1.3 min, 24 pos/s
+iteration 240: games 16, decisive 13, positions 1974, loss 2.905, 1.3 min, 26 pos/s
+iteration 241: games 17, decisive 14, positions 1947, loss 2.895, 1.3 min, 25 pos/s
+iteration 242: games 11, decisive 10, positions 1210, loss 2.897, 1.3 min, 16 pos/s
+iteration 243: games 21, decisive 16, positions 2189, loss 2.909, 1.3 min, 29 pos/s
+iteration 244: games 12, decisive 10, positions 1348, loss 2.902, 1.3 min, 17 pos/s
+iteration 245: games 15, decisive 12, positions 1906, loss 2.903, 1.3 min, 24 pos/s
+iteration 246: games 17, decisive 15, positions 1797, loss 2.904, 1.2 min, 24 pos/s
+iteration 247: games 12, decisive 9, positions 1583, loss 2.910, 1.3 min, 21 pos/s
+iteration 248: games 21, decisive 18, positions 2512, loss 2.906, 1.3 min, 33 pos/s
+iteration 249: games 13, decisive 11, positions 1152, loss 2.903, 1.3 min, 15 pos/s
+iteration 250: games 17, decisive 15, positions 1855, loss 2.905, 1.3 min, 24 pos/s
+iteration 251: games 12, decisive 10, positions 1750, loss 2.906, 1.3 min, 23 pos/s
+iteration 252: games 12, decisive 8, positions 1612, loss 2.901, 1.3 min, 21 pos/s
+iteration 253: games 14, decisive 9, positions 2127, loss 2.905, 1.2 min, 28 pos/s
+iteration 254: games 12, decisive 10, positions 1250, loss 2.910, 1.3 min, 17 pos/s
+iteration 255: games 17, decisive 15, positions 2386, loss 2.904, 1.3 min, 30 pos/s
+iteration 256: games 18, decisive 16, positions 2086, loss 2.905, 1.2 min, 28 pos/s
+iteration 257: games 8, decisive 7, positions 1089, loss 2.907, 1.3 min, 14 pos/s
+iteration 258: games 17, decisive 12, positions 2271, loss 2.903, 1.3 min, 30 pos/s
+iteration 259: games 13, decisive 11, positions 1776, loss 2.903, 1.2 min, 24 pos/s
+iteration 260: games 15, decisive 13, positions 2068, loss 2.915, 1.2 min, 28 pos/s
+iteration 261: games 9, decisive 9, positions 1236, loss 2.903, 1.3 min, 16 pos/s
+iteration 262: games 14, decisive 11, positions 2253, loss 2.905, 1.3 min, 30 pos/s
+iteration 263: games 13, decisive 11, positions 1357, loss 2.900, 1.3 min, 17 pos/s
+iteration 264: games 17, decisive 15, positions 2233, loss 2.905, 1.3 min, 30 pos/s
+iteration 265: games 14, decisive 13, positions 1873, loss 2.903, 1.3 min, 25 pos/s
+iteration 266: games 14, decisive 11, positions 1661, loss 2.903, 1.3 min, 21 pos/s
+iteration 267: games 15, decisive 12, positions 1396, loss 2.895, 1.2 min, 19 pos/s
+iteration 268: games 12, decisive 10, positions 1845, loss 2.900, 1.2 min, 25 pos/s
+iteration 269: games 16, decisive 13, positions 2197, loss 2.898, 1.3 min, 29 pos/s
+iteration 270: games 13, decisive 13, positions 1323, loss 2.899, 1.3 min, 17 pos/s
+iteration 271: games 18, decisive 16, positions 2306, loss 2.901, 1.3 min, 30 pos/s
+iteration 272: games 11, decisive 11, positions 1039, loss 2.898, 1.3 min, 14 pos/s
+iteration 273: games 18, decisive 14, positions 2161, loss 2.891, 1.3 min, 29 pos/s
+iteration 274: games 13, decisive 7, positions 1717, loss 2.887, 1.3 min, 23 pos/s
+iteration 275: games 13, decisive 11, positions 1712, loss 2.901, 1.2 min, 23 pos/s
+iteration 276: games 11, decisive 11, positions 1887, loss 2.890, 1.2 min, 26 pos/s
+iteration 277: games 14, decisive 13, positions 1592, loss 2.896, 1.3 min, 21 pos/s
+iteration 278: games 15, decisive 12, positions 2409, loss 2.887, 1.3 min, 32 pos/s
+iteration 279: games 13, decisive 11, positions 1389, loss 2.899, 1.3 min, 18 pos/s
+iteration 280: games 14, decisive 9, positions 1901, loss 2.894, 1.3 min, 24 pos/s
+iteration 281: games 12, decisive 12, positions 1460, loss 2.888, 1.3 min, 19 pos/s
+iteration 282: games 18, decisive 12, positions 2241, loss 2.886, 1.3 min, 29 pos/s
+iteration 283: games 10, decisive 4, positions 1579, loss 2.877, 1.3 min, 21 pos/s
+iteration 284: games 16, decisive 13, positions 2259, loss 2.889, 1.3 min, 30 pos/s
+iteration 285: games 15, decisive 14, positions 1275, loss 2.886, 1.3 min, 16 pos/s
+iteration 286: games 10, decisive 7, positions 1604, loss 2.882, 1.3 min, 20 pos/s
+iteration 287: games 16, decisive 8, positions 2332, loss 2.880, 1.3 min, 31 pos/s
+iteration 288: games 12, decisive 8, positions 1327, loss 2.881, 1.3 min, 17 pos/s
+iteration 289: games 14, decisive 12, positions 2169, loss 2.881, 1.3 min, 28 pos/s
+iteration 290: games 12, decisive 9, positions 1708, loss 2.887, 1.3 min, 22 pos/s
+iteration 291: games 13, decisive 12, positions 1430, loss 2.887, 1.3 min, 18 pos/s
+iteration 292: games 21, decisive 18, positions 2290, loss 2.886, 1.3 min, 30 pos/s
+iteration 293: games 15, decisive 13, positions 1654, loss 2.891, 1.3 min, 21 pos/s
+iteration 294: games 18, decisive 15, positions 1899, loss 2.894, 1.3 min, 25 pos/s
+iteration 295: games 16, decisive 14, positions 1782, loss 2.899, 1.3 min, 23 pos/s
+iteration 296: games 10, decisive 8, positions 1464, loss 2.901, 1.3 min, 19 pos/s
+iteration 297: games 16, decisive 14, positions 1809, loss 2.896, 1.3 min, 24 pos/s
+iteration 298: games 12, decisive 9, positions 1825, loss 2.887, 1.3 min, 24 pos/s
+iteration 299: games 13, decisive 10, positions 1915, loss 2.887, 1.2 min, 26 pos/s
+iteration 300: games 12, decisive 7, positions 2029, loss 2.885, 1.2 min, 27 pos/s
+iteration 301: games 11, decisive 11, positions 1137, loss 2.885, 1.3 min, 15 pos/s
+iteration 302: games 8, decisive 6, positions 1457, loss 2.883, 1.3 min, 19 pos/s
+iteration 303: games 17, decisive 9, positions 2606, loss 2.880, 1.3 min, 34 pos/s
+iteration 304: games 16, decisive 13, positions 1949, loss 2.882, 1.3 min, 25 pos/s
+iteration 305: games 13, decisive 10, positions 1515, loss 2.883, 1.3 min, 20 pos/s
+iteration 306: games 10, decisive 6, positions 1418, loss 2.878, 1.3 min, 19 pos/s
+iteration 307: games 15, decisive 12, positions 1967, loss 2.879, 1.3 min, 26 pos/s
+iteration 308: games 18, decisive 17, positions 2087, loss 2.883, 1.3 min, 28 pos/s
+iteration 309: games 13, decisive 11, positions 1394, loss 2.889, 1.2 min, 19 pos/s
+iteration 310: games 14, decisive 8, positions 2003, loss 2.890, 1.3 min, 27 pos/s
+iteration 311: games 16, decisive 14, positions 1791, loss 2.881, 1.3 min, 23 pos/s
+iteration 312: games 14, decisive 9, positions 1574, loss 2.883, 1.3 min, 21 pos/s
+iteration 313: games 12, decisive 9, positions 1694, loss 2.879, 1.3 min, 22 pos/s
+iteration 314: games 13, decisive 9, positions 2175, loss 2.884, 1.3 min, 28 pos/s
+iteration 315: games 13, decisive 10, positions 1383, loss 2.883, 1.3 min, 18 pos/s
+iteration 316: games 12, decisive 8, positions 1822, loss 2.874, 1.3 min, 24 pos/s
+iteration 317: games 12, decisive 7, positions 1696, loss 2.881, 1.3 min, 22 pos/s
+iteration 318: games 13, decisive 7, positions 1919, loss 2.881, 1.3 min, 25 pos/s
+iteration 319: games 11, decisive 6, positions 2100, loss 2.876, 1.2 min, 28 pos/s
+iteration 320: games 13, decisive 11, positions 1543, loss 2.878, 1.3 min, 20 pos/s
+iteration 321: games 13, decisive 10, positions 1864, loss 2.872, 1.3 min, 24 pos/s
+iteration 322: games 12, decisive 9, positions 1837, loss 2.875, 1.3 min, 23 pos/s
+iteration 323: games 14, decisive 13, positions 1672, loss 2.871, 1.3 min, 22 pos/s
+iteration 324: games 10, decisive 4, positions 1407, loss 2.871, 1.3 min, 18 pos/s
+iteration 325: games 15, decisive 10, positions 1765, loss 2.874, 1.3 min, 23 pos/s
+iteration 326: games 20, decisive 16, positions 2389, loss 2.869, 1.2 min, 32 pos/s
+iteration 327: games 12, decisive 11, positions 1088, loss 2.875, 1.3 min, 14 pos/s
+iteration 328: games 15, decisive 11, positions 1962, loss 2.870, 1.3 min, 26 pos/s
+iteration 329: games 14, decisive 10, positions 1841, loss 2.875, 1.3 min, 24 pos/s
+iteration 330: games 10, decisive 7, positions 1356, loss 2.870, 1.3 min, 17 pos/s
+iteration 331: games 15, decisive 12, positions 1971, loss 2.868, 1.3 min, 26 pos/s
+iteration 332: games 12, decisive 7, positions 1937, loss 2.867, 1.2 min, 26 pos/s
+iteration 333: games 12, decisive 10, positions 1393, loss 2.866, 1.3 min, 18 pos/s
+iteration 334: games 10, decisive 7, positions 1387, loss 2.865, 1.3 min, 18 pos/s
+iteration 335: games 15, decisive 10, positions 2327, loss 2.870, 1.3 min, 31 pos/s
+iteration 336: games 19, decisive 17, positions 1987, loss 2.866, 1.3 min, 26 pos/s
+iteration 337: games 10, decisive 9, positions 1044, loss 2.872, 1.3 min, 14 pos/s
+iteration 338: games 15, decisive 9, positions 2097, loss 2.871, 1.3 min, 28 pos/s
+iteration 339: games 12, decisive 9, positions 1439, loss 2.873, 1.3 min, 19 pos/s
+iteration 340: games 13, decisive 11, positions 1804, loss 2.875, 1.3 min, 23 pos/s
+iteration 341: games 11, decisive 8, positions 1611, loss 2.872, 1.3 min, 21 pos/s
+iteration 342: games 11, decisive 9, positions 1470, loss 2.877, 1.3 min, 19 pos/s
+iteration 343: games 8, decisive 6, positions 1396, loss 2.876, 1.3 min, 18 pos/s
+iteration 344: games 14, decisive 11, positions 2384, loss 2.872, 1.3 min, 30 pos/s
+iteration 345: games 11, decisive 9, positions 1644, loss 2.868, 1.3 min, 21 pos/s
+iteration 346: games 10, decisive 8, positions 1609, loss 2.873, 1.3 min, 21 pos/s
+iteration 347: games 12, decisive 8, positions 2093, loss 2.871, 1.3 min, 28 pos/s
+iteration 348: games 14, decisive 12, positions 1693, loss 2.871, 1.3 min, 22 pos/s
+iteration 349: games 9, decisive 9, positions 1302, loss 2.871, 1.3 min, 17 pos/s
+iteration 350: games 16, decisive 9, positions 2395, loss 2.868, 1.2 min, 32 pos/s
+iteration 351: games 13, decisive 10, positions 1654, loss 2.870, 1.3 min, 22 pos/s
+iteration 352: games 8, decisive 6, positions 1152, loss 2.866, 1.3 min, 15 pos/s
+iteration 353: games 11, decisive 9, positions 1787, loss 2.856, 1.3 min, 23 pos/s
+iteration 354: games 15, decisive 10, positions 2224, loss 2.864, 1.3 min, 29 pos/s
+iteration 355: games 14, decisive 12, positions 1539, loss 2.865, 1.3 min, 20 pos/s
+iteration 356: games 12, decisive 10, positions 1529, loss 2.868, 1.3 min, 20 pos/s
+iteration 357: games 15, decisive 12, positions 2024, loss 2.878, 1.3 min, 26 pos/s
+iteration 358: games 14, decisive 13, positions 1846, loss 2.865, 1.3 min, 24 pos/s
+iteration 359: games 9, decisive 6, positions 1387, loss 2.875, 1.3 min, 18 pos/s
+iteration 360: games 13, decisive 9, positions 1765, loss 2.871, 1.3 min, 23 pos/s
+iteration 361: games 14, decisive 11, positions 1942, loss 2.873, 1.3 min, 26 pos/s
+iteration 362: games 11, decisive 9, positions 1358, loss 2.877, 1.3 min, 18 pos/s
+iteration 363: games 9, decisive 6, positions 1747, loss 2.872, 1.3 min, 23 pos/s
+iteration 364: games 13, decisive 8, positions 1744, loss 2.867, 1.3 min, 23 pos/s
+iteration 365: games 11, decisive 6, positions 1611, loss 2.868, 1.3 min, 21 pos/s
+iteration 366: games 17, decisive 13, positions 2033, loss 2.866, 1.3 min, 26 pos/s
+iteration 367: games 8, decisive 7, positions 1021, loss 2.864, 1.3 min, 13 pos/s
+iteration 368: games 14, decisive 10, positions 2370, loss 2.867, 1.3 min, 31 pos/s
+iteration 369: games 10, decisive 7, positions 1325, loss 2.869, 1.3 min, 17 pos/s
+iteration 370: games 8, decisive 4, positions 1526, loss 2.860, 1.3 min, 20 pos/s
+iteration 371: games 14, decisive 7, positions 2452, loss 2.861, 1.3 min, 32 pos/s
+iteration 372: games 8, decisive 6, positions 1004, loss 2.856, 1.3 min, 13 pos/s
+iteration 373: games 17, decisive 16, positions 2285, loss 2.862, 1.2 min, 31 pos/s
+iteration 374: games 10, decisive 6, positions 1424, loss 2.866, 1.3 min, 18 pos/s
+iteration 375: games 12, decisive 8, positions 1769, loss 2.868, 1.3 min, 22 pos/s
+iteration 376: games 8, decisive 6, positions 1358, loss 2.868, 1.7 min, 13 pos/s
+iteration 377: games 13, decisive 8, positions 2024, loss 2.868, 1.2 min, 29 pos/s
+iteration 378: games 10, decisive 7, positions 1555, loss 2.866, 1.3 min, 20 pos/s
+iteration 379: games 13, decisive 7, positions 2220, loss 2.865, 1.3 min, 29 pos/s
+iteration 380: games 10, decisive 9, positions 1592, loss 2.865, 1.3 min, 21 pos/s
+iteration 381: games 9, decisive 5, positions 1683, loss 2.864, 1.3 min, 22 pos/s
+iteration 382: games 12, decisive 8, positions 1933, loss 2.857, 1.2 min, 26 pos/s
+iteration 383: games 10, decisive 7, positions 1283, loss 2.862, 1.2 min, 17 pos/s
+iteration 384: games 17, decisive 14, positions 2371, loss 2.860, 1.3 min, 31 pos/s
+iteration 385: games 10, decisive 7, positions 1432, loss 2.866, 1.3 min, 19 pos/s
+iteration 386: games 16, decisive 14, positions 1678, loss 2.862, 1.3 min, 22 pos/s
+iteration 387: games 11, decisive 7, positions 1736, loss 2.858, 1.3 min, 22 pos/s
+iteration 388: games 11, decisive 6, positions 1735, loss 2.863, 1.3 min, 23 pos/s
+iteration 389: games 13, decisive 11, positions 1784, loss 2.868, 1.3 min, 23 pos/s
+iteration 390: games 14, decisive 13, positions 1692, loss 2.865, 1.2 min, 23 pos/s
+iteration 391: games 12, decisive 10, positions 1708, loss 2.871, 1.3 min, 22 pos/s
+iteration 392: games 15, decisive 12, positions 1989, loss 2.873, 1.3 min, 26 pos/s
+iteration 393: games 11, decisive 9, positions 1447, loss 2.876, 1.3 min, 18 pos/s
+iteration 394: games 14, decisive 9, positions 1971, loss 2.871, 1.3 min, 25 pos/s
+iteration 395: games 12, decisive 10, positions 1596, loss 2.872, 1.3 min, 21 pos/s
+iteration 396: games 9, decisive 5, positions 1468, loss 2.873, 1.3 min, 19 pos/s
+iteration 397: games 11, decisive 7, positions 1941, loss 2.863, 1.3 min, 26 pos/s
+iteration 398: games 10, decisive 7, positions 1527, loss 2.870, 1.3 min, 20 pos/s
+iteration 399: games 14, decisive 11, positions 2218, loss 2.867, 1.3 min, 30 pos/s
+iteration 400: games 11, decisive 9, positions 1661, loss 2.860, 1.3 min, 22 pos/s
+iteration 401: games 11, decisive 8, positions 1737, loss 2.853, 1.3 min, 22 pos/s
+iteration 402: games 10, decisive 7, positions 1507, loss 2.865, 1.3 min, 19 pos/s
+iteration 403: games 11, decisive 7, positions 1717, loss 2.867, 1.3 min, 23 pos/s
+iteration 404: games 10, decisive 7, positions 1602, loss 2.867, 1.3 min, 21 pos/s
+iteration 405: games 16, decisive 13, positions 2206, loss 2.862, 1.3 min, 29 pos/s
+iteration 406: games 19, decisive 18, positions 1811, loss 2.869, 1.3 min, 23 pos/s
+iteration 407: games 9, decisive 7, positions 1164, loss 2.864, 1.3 min, 15 pos/s
+iteration 408: games 11, decisive 5, positions 2081, loss 2.863, 1.3 min, 28 pos/s
+iteration 409: games 11, decisive 11, positions 1097, loss 2.871, 2.6 min, 7 pos/s
+iteration 410: games 11, decisive 6, positions 2451, loss 2.862, 1.3 min, 32 pos/s
+iteration 411: games 14, decisive 7, positions 2054, loss 2.851, 1.3 min, 27 pos/s
+iteration 412: games 11, decisive 9, positions 1613, loss 2.852, 1.3 min, 21 pos/s
+iteration 413: games 9, decisive 7, positions 1439, loss 2.854, 1.3 min, 18 pos/s
+iteration 414: games 12, decisive 7, positions 1831, loss 2.851, 1.3 min, 24 pos/s
+iteration 415: games 12, decisive 11, positions 1681, loss 2.857, 1.3 min, 22 pos/s
+iteration 416: games 16, decisive 13, positions 1835, loss 2.860, 1.3 min, 24 pos/s
+iteration 417: games 12, decisive 9, positions 1854, loss 2.851, 1.3 min, 24 pos/s
+iteration 418: games 14, decisive 9, positions 1871, loss 2.858, 1.3 min, 25 pos/s
+iteration 419: games 8, decisive 7, positions 1139, loss 2.856, 1.3 min, 15 pos/s
+iteration 420: games 11, decisive 8, positions 2042, loss 2.853, 1.3 min, 27 pos/s
+iteration 421: games 10, decisive 8, positions 1498, loss 2.863, 1.3 min, 19 pos/s
+iteration 422: games 13, decisive 9, positions 2360, loss 2.859, 1.3 min, 31 pos/s
+iteration 423: games 9, decisive 7, positions 1203, loss 2.855, 1.3 min, 16 pos/s
+iteration 424: games 14, decisive 9, positions 2363, loss 2.852, 1.3 min, 31 pos/s
+iteration 425: games 7, decisive 7, positions 1021, loss 2.860, 2.1 min, 8 pos/s
+iteration 426: games 11, decisive 7, positions 2002, loss 2.868, 1.1 min, 29 pos/s
+iteration 427: games 10, decisive 7, positions 1920, loss 2.852, 1.3 min, 25 pos/s
+iteration 428: games 6, decisive 2, positions 1144, loss 2.859, 1.3 min, 15 pos/s
+iteration 429: games 19, decisive 14, positions 2552, loss 2.855, 1.3 min, 34 pos/s
+iteration 430: games 10, decisive 8, positions 1351, loss 2.865, 1.3 min, 17 pos/s
+iteration 431: games 12, decisive 11, positions 1764, loss 2.855, 1.3 min, 24 pos/s
+iteration 432: games 12, decisive 8, positions 1955, loss 2.859, 1.3 min, 26 pos/s
+iteration 433: games 11, decisive 8, positions 1498, loss 2.857, 1.3 min, 20 pos/s
+iteration 434: games 14, decisive 11, positions 1982, loss 2.863, 1.3 min, 26 pos/s
+iteration 435: games 8, decisive 7, positions 1049, loss 2.868, 1.3 min, 14 pos/s
+iteration 436: games 16, decisive 11, positions 2553, loss 2.863, 1.3 min, 34 pos/s
+iteration 437: games 11, decisive 9, positions 1226, loss 2.868, 1.3 min, 16 pos/s
+iteration 438: games 10, decisive 6, positions 1792, loss 2.869, 1.3 min, 24 pos/s
+iteration 439: games 15, decisive 12, positions 2357, loss 2.865, 1.3 min, 31 pos/s
+iteration 440: games 14, decisive 12, positions 1617, loss 2.877, 1.3 min, 21 pos/s
+iteration 441: games 10, decisive 9, positions 1171, loss 2.872, 1.3 min, 15 pos/s
+iteration 442: games 12, decisive 8, positions 2150, loss 2.873, 1.3 min, 28 pos/s
+iteration 443: games 9, decisive 7, positions 1364, loss 2.874, 1.3 min, 18 pos/s
+iteration 444: games 13, decisive 9, positions 1960, loss 2.865, 1.3 min, 26 pos/s
+iteration 445: games 11, decisive 10, positions 1549, loss 2.876, 1.3 min, 20 pos/s
+iteration 446: games 14, decisive 12, positions 1888, loss 2.884, 1.3 min, 25 pos/s
+iteration 447: games 6, decisive 4, positions 1153, loss 2.874, 1.3 min, 15 pos/s
+iteration 448: games 14, decisive 8, positions 2668, loss 2.869, 1.3 min, 35 pos/s
+iteration 449: games 11, decisive 10, positions 1422, loss 2.866, 1.3 min, 19 pos/s
+iteration 450: games 12, decisive 11, positions 1891, loss 2.856, 1.3 min, 25 pos/s
+iteration 451: games 13, decisive 9, positions 1964, loss 2.864, 1.3 min, 26 pos/s
+iteration 452: games 11, decisive 8, positions 1587, loss 2.863, 1.3 min, 21 pos/s
+iteration 453: games 5, decisive 3, positions 1003, loss 2.860, 1.3 min, 13 pos/s
+iteration 454: games 20, decisive 18, positions 2890, loss 2.869, 1.3 min, 38 pos/s
+iteration 455: games 9, decisive 7, positions 1159, loss 2.872, 1.3 min, 15 pos/s
+iteration 456: games 18, decisive 13, positions 2457, loss 2.872, 1.3 min, 32 pos/s
+iteration 457: games 8, decisive 7, positions 1020, loss 2.875, 1.3 min, 13 pos/s
+iteration 458: games 12, decisive 10, positions 1904, loss 2.879, 1.3 min, 25 pos/s
+iteration 459: games 9, decisive 5, positions 1870, loss 2.875, 1.3 min, 25 pos/s
+iteration 460: games 9, decisive 7, positions 1570, loss 2.873, 1.3 min, 20 pos/s
+iteration 461: games 16, decisive 12, positions 2271, loss 2.876, 1.3 min, 30 pos/s
+iteration 462: games 10, decisive 9, positions 1080, loss 2.867, 1.3 min, 14 pos/s
+iteration 463: games 10, decisive 9, positions 1332, loss 2.877, 1.3 min, 18 pos/s
+iteration 464: games 15, decisive 11, positions 2502, loss 2.872, 1.3 min, 33 pos/s
+iteration 465: games 16, decisive 14, positions 1807, loss 2.881, 1.3 min, 23 pos/s
+iteration 466: games 14, decisive 12, positions 1682, loss 2.882, 1.3 min, 22 pos/s
+iteration 467: games 11, decisive 8, positions 1386, loss 2.887, 1.3 min, 18 pos/s
+iteration 468: games 12, decisive 9, positions 2326, loss 2.889, 1.3 min, 30 pos/s
+iteration 469: games 10, decisive 8, positions 1413, loss 2.895, 1.3 min, 19 pos/s
+iteration 470: games 13, decisive 11, positions 1880, loss 2.893, 1.3 min, 25 pos/s
+iteration 471: games 9, decisive 7, positions 1438, loss 2.886, 1.3 min, 19 pos/s
+iteration 472: games 12, decisive 7, positions 2009, loss 2.890, 1.3 min, 26 pos/s
+iteration 473: games 14, decisive 8, positions 2075, loss 2.884, 1.3 min, 27 pos/s
+iteration 474: games 10, decisive 7, positions 1670, loss 2.880, 1.3 min, 22 pos/s
+iteration 475: games 10, decisive 8, positions 1594, loss 2.883, 1.3 min, 21 pos/s
+iteration 476: games 14, decisive 13, positions 2015, loss 2.889, 1.3 min, 26 pos/s
+iteration 477: games 12, decisive 6, positions 1602, loss 2.879, 1.3 min, 21 pos/s
+iteration 478: games 15, decisive 13, positions 2119, loss 2.887, 1.3 min, 27 pos/s
+iteration 479: games 7, decisive 5, positions 1218, loss 2.890, 1.3 min, 16 pos/s
+iteration 480: games 9, decisive 8, positions 1382, loss 2.886, 1.2 min, 19 pos/s
+iteration 481: games 13, decisive 9, positions 2420, loss 2.887, 1.3 min, 32 pos/s
+iteration 482: games 13, decisive 13, positions 1713, loss 2.892, 1.2 min, 23 pos/s
+iteration 483: games 8, decisive 5, positions 1563, loss 2.892, 1.3 min, 21 pos/s
+iteration 484: games 10, decisive 6, positions 1838, loss 2.890, 1.3 min, 24 pos/s
+iteration 485: games 10, decisive 7, positions 1334, loss 2.894, 1.3 min, 18 pos/s
+iteration 486: games 15, decisive 13, positions 1883, loss 2.897, 1.3 min, 25 pos/s
+iteration 487: games 12, decisive 9, positions 1940, loss 2.893, 1.3 min, 26 pos/s
+iteration 488: games 9, decisive 7, positions 1536, loss 2.888, 1.3 min, 20 pos/s
+iteration 489: games 14, decisive 9, positions 2450, loss 2.892, 1.3 min, 32 pos/s
+iteration 490: games 13, decisive 13, positions 1574, loss 2.900, 1.3 min, 21 pos/s
+iteration 491: games 10, decisive 7, positions 1598, loss 2.897, 1.3 min, 21 pos/s
+iteration 492: games 12, decisive 11, positions 1837, loss 2.896, 1.3 min, 24 pos/s
+iteration 493: games 10, decisive 7, positions 1578, loss 2.896, 1.3 min, 20 pos/s
+iteration 494: games 16, decisive 11, positions 2180, loss 2.902, 1.3 min, 29 pos/s
+iteration 495: games 12, decisive 10, positions 1387, loss 2.896, 1.3 min, 18 pos/s
+iteration 496: games 7, decisive 5, positions 1225, loss 2.897, 1.3 min, 16 pos/s
+iteration 497: games 15, decisive 12, positions 2649, loss 2.896, 1.3 min, 34 pos/s
+iteration 498: games 8, decisive 8, positions 1110, loss 2.899, 1.3 min, 15 pos/s
+iteration 499: games 13, decisive 7, positions 1940, loss 2.895, 1.4 min, 22 pos/s
+iteration 500: games 14, decisive 12, positions 2469, loss 2.901, 1.2 min, 34 pos/s
+iteration 501: games 14, decisive 13, positions 1272, loss 2.910, 1.3 min, 17 pos/s
+iteration 502: games 12, decisive 10, positions 1817, loss 2.894, 1.3 min, 24 pos/s
+iteration 503: games 10, decisive 8, positions 1270, loss 2.901, 1.3 min, 17 pos/s
+iteration 504: games 14, decisive 14, positions 2065, loss 2.911, 1.3 min, 27 pos/s
+iteration 505: games 8, decisive 7, positions 1591, loss 2.913, 1.3 min, 21 pos/s
+iteration 506: games 11, decisive 8, positions 2257, loss 2.905, 1.3 min, 30 pos/s
+iteration 507: games 9, decisive 6, positions 1031, loss 2.914, 1.3 min, 13 pos/s
+iteration 508: games 8, decisive 3, positions 1978, loss 2.908, 1.3 min, 26 pos/s
+iteration 509: games 10, decisive 6, positions 1650, loss 2.920, 1.3 min, 22 pos/s
+iteration 510: games 11, decisive 9, positions 1794, loss 2.920, 1.3 min, 23 pos/s
+iteration 511: games 10, decisive 9, positions 1843, loss 2.920, 1.3 min, 24 pos/s
+iteration 512: games 10, decisive 8, positions 1708, loss 2.914, 1.3 min, 22 pos/s
+iteration 513: games 8, decisive 6, positions 1324, loss 2.911, 1.3 min, 17 pos/s
+iteration 514: games 15, decisive 10, positions 2478, loss 2.913, 1.3 min, 32 pos/s
+iteration 515: games 11, decisive 11, positions 1707, loss 2.906, 1.3 min, 22 pos/s
+iteration 516: games 8, decisive 6, positions 1600, loss 2.914, 1.3 min, 21 pos/s
+iteration 517: games 10, decisive 6, positions 2389, loss 2.910, 1.3 min, 32 pos/s
+iteration 518: games 8, decisive 8, positions 1168, loss 2.907, 1.3 min, 15 pos/s
+iteration 519: games 7, decisive 4, positions 1102, loss 2.915, 1.3 min, 14 pos/s
+iteration 520: games 14, decisive 12, positions 2377, loss 2.903, 1.3 min, 31 pos/s
+iteration 521: games 12, decisive 11, positions 1292, loss 2.909, 1.3 min, 17 pos/s
+iteration 522: games 17, decisive 12, positions 2319, loss 2.906, 1.3 min, 30 pos/s
+iteration 523: games 12, decisive 11, positions 1428, loss 2.908, 1.3 min, 19 pos/s
+iteration 524: games 11, decisive 9, positions 1925, loss 2.899, 1.3 min, 25 pos/s
+iteration 525: games 10, decisive 9, positions 1571, loss 2.911, 1.2 min, 21 pos/s
+iteration 526: games 9, decisive 9, positions 1635, loss 2.912, 1.3 min, 21 pos/s
+iteration 527: games 13, decisive 9, positions 2372, loss 2.899, 1.3 min, 31 pos/s
+iteration 528: games 9, decisive 8, positions 1146, loss 2.909, 1.3 min, 15 pos/s
+iteration 529: games 11, decisive 7, positions 2167, loss 2.912, 1.3 min, 29 pos/s
+iteration 530: games 10, decisive 10, positions 1207, loss 2.911, 1.3 min, 16 pos/s
+iteration 531: games 9, decisive 6, positions 1764, loss 2.915, 1.3 min, 23 pos/s
+iteration 532: games 12, decisive 11, positions 1782, loss 2.919, 1.3 min, 23 pos/s
+iteration 533: games 9, decisive 5, positions 1781, loss 2.909, 1.3 min, 23 pos/s
+iteration 534: games 6, decisive 3, positions 1237, loss 2.916, 1.3 min, 16 pos/s
+iteration 535: games 13, decisive 8, positions 2595, loss 2.910, 1.3 min, 34 pos/s
+iteration 536: games 8, decisive 7, positions 1073, loss 2.904, 1.3 min, 14 pos/s
+iteration 537: games 10, decisive 6, positions 1943, loss 2.896, 1.3 min, 25 pos/s
+iteration 538: games 11, decisive 7, positions 1600, loss 2.899, 1.3 min, 21 pos/s
+iteration 539: games 10, decisive 8, positions 1638, loss 2.901, 1.3 min, 21 pos/s
+iteration 540: games 7, decisive 3, positions 1511, loss 2.894, 1.3 min, 20 pos/s
+iteration 541: games 10, decisive 7, positions 1981, loss 2.890, 1.3 min, 26 pos/s
+iteration 542: games 10, decisive 7, positions 2026, loss 2.901, 1.3 min, 26 pos/s
+iteration 543: games 12, decisive 9, positions 1993, loss 2.900, 1.3 min, 26 pos/s
+iteration 544: games 10, decisive 7, positions 1354, loss 2.898, 1.3 min, 18 pos/s
+iteration 545: games 8, decisive 5, positions 1377, loss 2.886, 1.3 min, 18 pos/s
+iteration 546: games 14, decisive 8, positions 2383, loss 2.899, 1.3 min, 31 pos/s
+iteration 547: games 9, decisive 7, positions 1183, loss 2.899, 1.2 min, 16 pos/s
+iteration 548: games 12, decisive 10, positions 1944, loss 2.894, 1.3 min, 26 pos/s
+iteration 549: games 11, decisive 10, positions 1727, loss 2.901, 1.2 min, 23 pos/s
+iteration 550: games 8, decisive 8, positions 1188, loss 2.894, 1.2 min, 16 pos/s
+iteration 551: games 10, decisive 5, positions 1688, loss 2.903, 1.2 min, 23 pos/s
+iteration 552: games 11, decisive 8, positions 1676, loss 2.900, 1.2 min, 23 pos/s
+iteration 553: games 11, decisive 6, positions 1767, loss 2.887, 1.2 min, 24 pos/s
+iteration 554: games 10, decisive 6, positions 1913, loss 2.893, 1.2 min, 26 pos/s
+iteration 555: games 8, decisive 4, positions 1449, loss 2.885, 1.2 min, 19 pos/s
+iteration 556: games 10, decisive 8, positions 2206, loss 2.893, 1.2 min, 30 pos/s
+iteration 557: games 12, decisive 9, positions 1893, loss 2.891, 1.2 min, 25 pos/s
+iteration 558: games 10, decisive 8, positions 1408, loss 2.889, 1.3 min, 19 pos/s
+iteration 559: games 11, decisive 8, positions 1782, loss 2.890, 1.2 min, 24 pos/s
+iteration 560: games 9, decisive 6, positions 1014, loss 2.888, 1.3 min, 13 pos/s
+iteration 561: games 15, decisive 9, positions 2535, loss 2.885, 1.3 min, 33 pos/s
+iteration 562: games 11, decisive 10, positions 1342, loss 2.883, 1.3 min, 18 pos/s
+iteration 563: games 10, decisive 6, positions 1696, loss 2.881, 1.3 min, 22 pos/s
+iteration 564: games 9, decisive 8, positions 1460, loss 2.885, 1.3 min, 19 pos/s
+iteration 565: games 13, decisive 9, positions 2014, loss 2.887, 1.3 min, 26 pos/s
+iteration 566: games 8, decisive 8, positions 1260, loss 2.896, 1.3 min, 16 pos/s
+iteration 567: games 10, decisive 9, positions 2173, loss 2.889, 1.3 min, 28 pos/s
+iteration 568: games 12, decisive 8, positions 1661, loss 2.888, 1.3 min, 22 pos/s
+iteration 569: games 9, decisive 8, positions 1417, loss 2.896, 1.3 min, 19 pos/s
+iteration 570: games 9, decisive 6, positions 1838, loss 2.887, 1.3 min, 24 pos/s
+iteration 571: games 8, decisive 7, positions 1281, loss 2.889, 1.3 min, 17 pos/s
+iteration 572: games 11, decisive 5, positions 2305, loss 2.891, 1.3 min, 30 pos/s
+iteration 573: games 6, decisive 5, positions 1228, loss 2.888, 1.3 min, 16 pos/s
+iteration 574: games 13, decisive 10, positions 2414, loss 2.883, 1.3 min, 31 pos/s
+iteration 575: games 5, decisive 2, positions 1061, loss 2.883, 1.2 min, 14 pos/s
+iteration 576: games 10, decisive 6, positions 2018, loss 2.885, 1.3 min, 26 pos/s
+iteration 577: games 12, decisive 10, positions 1989, loss 2.886, 1.3 min, 26 pos/s
+iteration 578: games 7, decisive 3, positions 1212, loss 2.883, 1.3 min, 16 pos/s
+iteration 579: games 10, decisive 4, positions 2232, loss 2.875, 1.3 min, 30 pos/s
